@@ -1,0 +1,21 @@
+# Rebuilt by the notebook; too large for GitHub
+acl_2015plus.json
+**/acl_2015plus.json
+ats_slr_work/acl-anthology/
+acl-anthology/
+
+# Raw database exports may not be redistributed
+ats_slr_work/db_exports/
+db_exports/
+
+# Notebook output folder and Python/Jupyter clutter
+ats_slr_work/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Manuscript is not shared before publication
+*.docx
+
+# Full texts of the reviewed studies are not redistributed
+*.pdf

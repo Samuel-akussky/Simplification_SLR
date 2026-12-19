@@ -1,0 +1,1046 @@
+source,anthology_id,year,title,reviewer1_rule_decision,reviewer2_manual_decision,final_screening_decision,eligibility_decision,included
+ACL Anthology,2015.jeptalnrecital-long.16,2015,Extraction automatique de paraphrases grand public pour les termes médicaux,E1,INC,INC,X-lang,no
+ACL Anthology,2015.jeptalnrecital-recital.2,2015,Désambiguïsation lexicale à base de connaissances par sélection distributionnelle et traits sémantiques,E1,E1,E1,,no
+ACL Anthology,2015.mtsummit-papers.2,2015,"Japanese news simplification: tak design, data set construction, and analysis of simplified text",INC,INC,INC,OK,yes
+ACL Anthology,2015.mtsummit-wpslt.6,2015,Simplify sentence structure for improving human post-editing efficiency on Chinese-to-English patent machine translation,INC,INC,INC,OK,yes
+ACL Anthology,N15-2002,2015,Reliable Lexical Simplification for Non-Native Speakers,INC,INC,INC,OK,yes
+ACL Anthology,P15-2011,2015,Simplifying Lexical Simplification: Do We Need Simplified Corpora?,INC,INC,INC,OK,yes
+ACL Anthology,P15-2135,2015,A Deeper Exploration of the Standard PB-SMT Approach to Text Simplification and its Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,P15-3006,2015,Evaluation Dataset and System for Japanese Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,P15-4015,2015,LEXenstein: A Framework for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,Q15-1021,2015,Problems in Current Text Simplification Research: New Data Can Help,INC,INC,INC,OK,yes
+ACL Anthology,R15-1079,2015,Translating from Original to Simplified Sentences using Moses: When does it Actually Work?,INC,INC,INC,OK,yes
+ACL Anthology,R15-1080,2015,Automatic Text Simplification for Spanish: Comparative Evaluation of Various Simplification Strategies,INC,INC,INC,OK,yes
+ACL Anthology,R15-2005,2015,Easy-read Documents as a Gold Standard for Evaluation of Text Simplification Output,INC,INC,INC,OK,yes
+ACL Anthology,W15-1604,2015,Design and Annotation of the First Italian Corpus for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W15-1845,2015,A Tool for Automatic Simplification of Swedish Texts,INC,INC,INC,OK,yes
+ACL Anthology,2016.clicit-1.25,2016,SIMPITIKI: a Simplification corpus for Italian,INC,INC,INC,OK,yes
+ACL Anthology,2016.gwc-1.22,2016,Sophisticated Lexical Databases - Simplified Usage: Mobile Applications and Browser Plugins For Wordnets,INC,E1,E1,,no
+ACL Anthology,2016.jeptalnrecital-long.2,2016,"Bleu, contusion, ecchymose : tri automatique de synonymes en fonction de leur difficulté de lecture et compréhension (Automatic ranking of synonyms according to their reading and comprehension difficulty)",E1,INC,INC,X-lang,no
+ACL Anthology,C16-1069,2016,Understanding the Lexical Simplification Needs of Non-Native Speakers of English,INC,INC,INC,OK,yes
+ACL Anthology,C16-1109,2016,Building a Monolingual Parallel Corpus for Text Simplification Using Sentence Similarity Based on Alignment between Word Embeddings,INC,INC,INC,OK,yes
+ACL Anthology,C16-1142,2016,Parallel Sentence Compression,INC,E1,E1,,no
+ACL Anthology,C16-1172,2016,Pre-Translation for Neural Machine Translation,E1,E1,E1,,no
+ACL Anthology,C16-1182,2016,Representation and Learning of Temporal Relations,E1,E1,E1,,no
+ACL Anthology,C16-1183,2016,Revisiting the Evaluation for Cross Document Event Coreference,E1,E1,E1,,no
+ACL Anthology,C16-1190,2016,Non-sentential Question Resolution using Sequence to Sequence Learning,E1,E1,E1,,no
+ACL Anthology,C16-2017,2016,Anita: An Intelligent Text Adaptation Tool,INC,INC,INC,OK,yes
+ACL Anthology,C16-2020,2016,A Customizable Editor for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,C16-2022,2016,Interactive Relation Extraction in Main Memory Database Systems,E1,E1,E1,,no
+ACL Anthology,C16-2036,2016,A Sentence Simplification System for Improving Relation Extraction,INC,INC,INC,OK,yes
+ACL Anthology,C16-3004,2016,Quality Estimation for Language Output Applications,INC,E1,E1,,no
+ACL Anthology,D16-1034,2016,PaCCSS-IT: A Parallel Corpus of Complex-Simple Sentences for Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D16-1114,2016,SimpleScience: Lexical Simplification of Scientific Terminology,INC,INC,INC,OK,yes
+ACL Anthology,L16-1029,2016,Error Typology and Remediation Strategies for Requirements Written in English by Non-Native Speakers,E1,E1,E1,,no
+ACL Anthology,L16-1035,2016,Evaluating Lexical Simplification and Vocabulary Knowledge for Learners of French: Possibilities of Using the FLELex Resource,INC,INC,INC,OK,yes
+ACL Anthology,L16-1045,2016,Evaluating the Readability of Text Simplification Output for Readers with Cognitive Disabilities,INC,INC,INC,OK,yes
+ACL Anthology,L16-1077,2016,A Corpus of Text Data and Gaze Fixations from Autistic and Non-Autistic Adults,INC,E2,E2,,no
+ACL Anthology,L16-1151,2016,CASSAurus: A Resource of Simpler Spanish Synonyms,INC,INC,INC,OK,yes
+ACL Anthology,L16-1264,2016,Adapting the TANL tool suite to Universal Dependencies,E1,E1,E1,,no
+ACL Anthology,L16-1295,2016,Building an Arabic Machine Translation Post-Edited Corpus: Guidelines and Annotation,E1,E1,E1,,no
+ACL Anthology,L16-1361,2016,TermoPL - a Flexible Tool for Terminology Extraction,E1,E1,E1,,no
+ACL Anthology,L16-1491,2016,Benchmarking Lexical Simplification Systems,INC,INC,INC,OK,yes
+ACL Anthology,L16-1565,2016,NorGramBank: A ‘Deep’ Treebank for Norwegian,E1,E1,E1,,no
+ACL Anthology,L16-1644,2016,Graphical Annotation for Syntax-Semantics Mapping,E1,E1,E1,,no
+ACL Anthology,P16-2055,2016,Text Simplification as Tree Labeling,INC,INC,INC,OK,yes
+ACL Anthology,P16-3001,2016,Controlled and Balanced Dataset for Japanese Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,Q16-1029,2016,Optimizing Statistical Machine Translation for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W16-3411,2016,Can Text Simplification Help Machine Translation?,INC,INC,INC,OK,yes
+ACL Anthology,W16-3506,2016,Aligning Texts and Knowledge Bases with Semantic Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W16-4107,2016,Reducing lexical complexity as a tool to increase text accessibility for children with dyslexia,INC,INC,INC,OK,yes
+ACL Anthology,W16-4110,2016,A Preliminary Study of Statistically Predictive Syntactic Complexity Features and Manual Simplifications in Basque,INC,INC,INC,OK,yes
+ACL Anthology,W16-4118,2016,Similarity-Based Alignment of Monolingual Corpora for Text Simplification Purposes,INC,INC,INC,OK,yes
+ACL Anthology,W16-4125,2016,"Learning pressures reduce morphological complexity: Linking corpus, computational and experimental evidence",E1,E1,E1,,no
+ACL Anthology,W16-4901,2016,Simplification of Example Sentences for Learners of Japanese Functional Expressions,INC,INC,INC,OK,yes
+ACL Anthology,W16-4912,2016,Japanese Lexical Simplification for Non-Native Speakers,INC,INC,INC,OK,yes
+ACL Anthology,W16-6620,2016,Unsupervised Sentence Simplification Using Deep Semantics,INC,INC,INC,OK,yes
+ACL Anthology,2017.clicit-1.59,2017,The Impact of Phrases on Italian Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D17-1062,2017,Sentence Simplification with Deep Reinforcement Learning,INC,INC,INC,OK,yes
+ACL Anthology,D17-1064,2017,Split and Rephrase,INC,INC,INC,OK,yes
+ACL Anthology,D17-1220,2017,Break it Down for Me: A Study in Automated Lyric Annotation,INC,E1,E1,,no
+ACL Anthology,D17-1287,2017,A Simpler and More Generalizable Story Detector using Verb and Character Features,E1,E1,E1,,no
+ACL Anthology,E17-1082,2017,Metaheuristic Approaches to Lexical Substitution and Simplification,INC,INC,INC,OK,yes
+ACL Anthology,E17-2006,2017,Lexical Simplification with Neural Ranking,INC,INC,INC,OK,yes
+ACL Anthology,I17-1030,2017,Learning How to Simplify From Explicit Labeling of Complex-Simplified Text Pairs,INC,INC,INC,OK,yes
+ACL Anthology,I17-2019,2017,Semantic Features Based on Word Alignments for Estimating Quality of Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,I17-2073,2017,Lexical Simplification with the Deep Structured Similarity Model,INC,INC,INC,OK,yes
+ACL Anthology,I17-3007,2017,MUSST: A Multilingual Syntactic Simplification Tool,INC,INC,INC,OK,yes
+ACL Anthology,I17-3012,2017,Automatic Difficulty Assessment for Chinese Texts,E2,E2,E2,,no
+ACL Anthology,K17-3023,2017,Initial Explorations of CCG Supertagging for Universal Dependency Parsing,E1,E1,E1,,no
+ACL Anthology,P17-2014,2017,Exploring Neural Text Simplification Models,INC,INC,INC,OK,yes
+ACL Anthology,P17-2016,2017,Sentence Alignment Methods for Improving Text Simplification Systems,INC,INC,INC,OK,yes
+ACL Anthology,Q17-1008,2017,Cross-Sentence N-ary Relation Extraction with Graph LSTMs,E1,E1,E1,,no
+ACL Anthology,R17-1027,2017,Automatic Identification of AltLexes using Monolingual Parallel Corpora,INC,E1,E1,,no
+ACL Anthology,R17-1104,2017,Multilingual and Cross-Lingual Complex Word Identification,E2,E2,E2,,no
+ACL Anthology,W17-2044,2017,Services for text simplification and analysis,INC,INC,INC,OK,yes
+ACL Anthology,W17-3607,2017,Framework for the Analysis of Simplified Texts Taking Discourse into Account: the Basque Causal Relations as Case Study,INC,INC,INC,OK,yes
+ACL Anthology,W17-5013,2017,Combining Multiple Corpora for Readability Assessment for People with Cognitive Disabilities,E2,E2,E2,,no
+ACL Anthology,W17-5035,2017,Simplifying metaphorical language for young readers: A corpus study on news text,INC,INC,INC,OK,yes
+ACL Anthology,W17-5406,2017,An Adaptable Lexical Simplification Architecture for Major Ibero-Romance Languages,INC,INC,INC,OK,yes
+ACL Anthology,W17-6307,2017,Splitting Complex English Sentences,INC,INC,INC,OK,yes
+ACL Anthology,2018.eamt-main.8,2018,Reading Comprehension of Machine Translation Output: What Makes for a Better Read?,E1,E1,E1,,no
+ACL Anthology,2018.jeptalnrecital-court.28,2018,Utilisation d’une base de connaissances de spécialité et de sens commun pour la simplification de comptes-rendus radiologiques (Radiological text simplification using a general knowledge base),INC,INC,INC,X-lang,no
+ACL Anthology,2018.jeptalnrecital-court.34,2018,A comparative study of word embeddings and other features for lexical complexity detection in French,E2,E2,E2,,no
+ACL Anthology,2018.jeptalnrecital-recital.12,2018,Approche lexicale de la simplification automatique de textes médicaux (Lexical approach for the automatic simplification of medical texts),INC,INC,INC,X-lang,no
+ACL Anthology,C18-1019,2018,Personalizing Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,C18-1021,2018,"Lexi: A tool for adaptive, personalized text simplification",INC,INC,INC,OK,yes
+ACL Anthology,C18-1028,2018,Par4Sim – Adaptive Paraphrasing for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,C18-1034,2018,A Nontrivial Sentence Corpus for the Task of Sentence Readability Assessment in Portuguese,E2,E2,E2,,no
+ACL Anthology,C18-1039,2018,Dynamic Multi-Level Multi-Task Learning for Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,C18-1114,2018,Who Feels What and Why? Annotation of a Literature Corpus with Semantic Roles of Emotions,E1,E1,E1,,no
+ACL Anthology,C18-1179,2018,An Analysis of Annotated Corpora for Emotion Classification in Text,E1,E1,E1,,no
+ACL Anthology,C18-1195,2018,Graphene: Semantically-Linked Propositions in Open Information Extraction,E1,E1,E1,,no
+ACL Anthology,C18-1218,2018,ReSyf: a French lexicon with ranked synonyms,INC,INC,INC,OK,yes
+ACL Anthology,C18-2013,2018,SetExpander: End-to-end Term Set Expansion Based on Multi-Context Term Embeddings,E1,E1,E1,,no
+ACL Anthology,C18-2029,2018,WARP-Text: a Web-Based Tool for Annotating Relationships between Pairs of Texts,E1,E1,E1,,no
+ACL Anthology,C18-3005,2018,Data-Driven Text Simplification,INC,E3,E3,,no
+ACL Anthology,D18-1026,2018,Adversarial Propagation and Zero-Shot Cross-Lingual Transfer of Word Vector Specialization,INC,E1,E1,,no
+ACL Anthology,D18-1079,2018,Using active learning to expand training data for implicit discourse relation recognition,E1,E1,E1,,no
+ACL Anthology,D18-1081,2018,BLEU is Not Suitable for the Evaluation of Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D18-1143,2018,Improving Large-Scale Fact-Checking using Decomposable Attention Models and Lexical Tagging,E1,E1,E1,,no
+ACL Anthology,D18-1355,2018,Integrating Transformer and Paraphrase Rules for Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D18-1410,2018,A Word-Complexity Lexicon and A Neural Readability Ranking Model for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D18-2004,2018,Term Set Expansion based NLP Architect by Intel AI Lab,E1,E1,E1,,no
+ACL Anthology,D18-2009,2018,Demonstrating Par4Sem - A Semantic Writing Aid with Adaptive Paraphrasing,INC,INC,INC,OK,yes
+ACL Anthology,J18-2001,2018,A Dependency Perspective on RST Discourse Parsing and Evaluation,E1,E1,E1,,no
+ACL Anthology,J18-4005,2018,Book Review: Automatic Text Simplification by Horacio Saggion,E3,E3,E3,,no
+ACL Anthology,K18-1029,2018,Comparing Models of Associative Meaning: An Empirical Investigation of Reference in Simple Language Games,INC,E1,E1,,no
+ACL Anthology,L18-1072,2018,Crowdsourced Corpus of Sentence Simplification with Core Vocabulary,INC,INC,INC,OK,yes
+ACL Anthology,L18-1185,2018,Simplified Corpus with Core Vocabulary,INC,INC,INC,OK,yes
+ACL Anthology,L18-1479,2018,A Detailed Evaluation of Neural Sequence-to-Sequence Models for In-domain and Cross-domain Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,L18-1514,2018,CEFR-based Lexical Simplification Dataset,INC,INC,INC,OK,yes
+ACL Anthology,L18-1553,2018,Text Simplification from Professionally Produced Corpora,INC,INC,INC,OK,yes
+ACL Anthology,L18-1615,2018,CATS: A Tool for Customized Alignment of Text Simplification Corpora,INC,INC,INC,OK,yes
+ACL Anthology,L18-1685,2018,SimPA: A Sentence-Level Simplification Corpus for the Public Administration Domain,INC,INC,INC,OK,yes
+ACL Anthology,N18-1018,2018,Query and Output: Generating Words by Querying Distributed Word Representations for Paraphrase Generation,INC,E1,E1,,no
+ACL Anthology,N18-1019,2018,Simplification Using Paraphrases and Context-Based Lexical Substitution,INC,INC,INC,OK,yes
+ACL Anthology,N18-1048,2018,Post-Specialisation: Retrofitting Vectors of Words Unseen in Lexical Resources,INC,E1,E1,,no
+ACL Anthology,N18-1063,2018,Semantic Structural Evaluation for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,N18-2013,2018,Sentence Simplification with Memory-Augmented Neural Networks,INC,INC,INC,OK,yes
+ACL Anthology,N18-6002,2018,Deep Learning Approaches to Text Production,E1,E3,E3,,no
+ACL Anthology,P18-1004,2018,Explicit Retrofitting of Distributional Word Vectors,INC,E1,E1,,no
+ACL Anthology,P18-1016,2018,Simple and Effective Text Simplification Using Semantic and Neural Methods,INC,INC,INC,OK,yes
+ACL Anthology,P18-1059,2018,Inherent Biases in Reference-based Evaluation for Grammatical Error Correction,INC,E1,E1,,no
+ACL Anthology,P18-1133,2018,Sequicity: Simplifying Task-oriented Dialogue Systems with Single Sequence-to-Sequence Architectures,E1,E1,E1,,no
+ACL Anthology,P18-2071,2018,SciDTB: Discourse Dependency TreeBank for Scientific Abstracts,E1,E1,E1,,no
+ACL Anthology,P18-2078,2018,Simplified Abugidas,E1,E1,E1,,no
+ACL Anthology,P18-2113,2018,Learning Simplifications for Specific Target Audiences,INC,INC,INC,OK,yes
+ACL Anthology,W18-2906,2018,A neural parser as a direct classifier for head-final languages,E1,E1,E1,,no
+ACL Anthology,W18-3513,2018,Political discourse classification in social networks using context sensitive convolutional neural networks,E1,E1,E1,,no
+ACL Anthology,W18-5003,2018,Predicting misreadings from gaze in children with reading difficulties,INC,E2,E2,,no
+ACL Anthology,W18-5005,2018,Estimating Linguistic Complexity for Science Texts,INC,E2,E2,,no
+ACL Anthology,W18-5035,2018,OneStopEnglish corpus: A new corpus for automatic readability assessment and text simplification,INC,INC,INC,OK,yes
+ACL Anthology,W18-5207,2018,Annotating Claims in the Vaccination Debate,E1,E1,E1,,no
+ACL Anthology,W18-5411,2018,Rule induction for global explanation of trained models,E1,E1,E1,,no
+ACL Anthology,W18-5610,2018,Identification of Parallel Sentences in Comparable Monolingual Corpora from Different Registers,E1,INC,INC,OK,yes
+ACL Anthology,W18-5814,2018,On Hapax Legomena and Morphological Productivity,E1,E1,E1,,no
+ACL Anthology,W18-6542,2018,Sentence Packaging in Text Generation from Semantic Graphs as a Community Detection Problem,E1,E1,E1,,no
+ACL Anthology,W18-7001,2018,The Interface Between Readability and Automatic Text Simplification,INC,INC,INC,X-short,no
+ACL Anthology,W18-7004,2018,Assisted Lexical Simplification for French Native Children with Reading Difficulties,INC,INC,INC,OK,yes
+ACL Anthology,W18-7005,2018,Reference-less Quality Estimation of Text Simplification Systems,INC,INC,INC,OK,yes
+ACL Anthology,W18-7006,2018,Improving Machine Translation of English Relative Clauses with Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W18-9010,2018,Phrase-Level Metaphor Identification Using Distributed Representations of Word Meaning,INC,E1,E1,,no
+ACL Anthology,Y18-1051,2018,Lexical Substitution is Practical for Rare Word Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2019.clicit-1.26,2019,Italian and English Sentence Simplification: How Many Differences?,INC,INC,INC,OK,yes
+ACL Anthology,2019.clicit-1.6,2019,"An Empirical Analysis of Linguistic, Typographic, and Structural Features in Simplified German Texts",INC,INC,INC,OK,yes
+ACL Anthology,2019.jeptalnrecital-court.11,2019,Détection automatique de phrases parallèles dans un corpus biomédical comparable technique / simplifié (Automatic detection of parallel sentences in comparable biomedical corpora),INC,INC,INC,X-lang,no
+ACL Anthology,D19-1166,2019,Controlling Text Complexity in Neural Machine Translation,E2,INC,INC,OK,yes
+ACL Anthology,D19-1170,2019,A Multi-Type Multi-Span Network for Reading Comprehension that Requires Discrete Reasoning,E1,E1,E1,,no
+ACL Anthology,D19-1226,2019,Cross-lingual Semantic Specialization via Lexical Relation Induction,INC,E1,E1,,no
+ACL Anthology,D19-1313,2019,Exploring Diverse Expressions for Paraphrase Generation,INC,E1,E1,,no
+ACL Anthology,D19-1318,2019,Deep Copycat Networks for Text-to-Text Generation,INC,INC,INC,OK,yes
+ACL Anthology,D19-1491,2019,Recursive Context-Aware Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,D19-1605,2019,Can You Unpack That? Learning to Rewrite Questions-in-Context,E1,E1,E1,,no
+ACL Anthology,D19-2007,2019,Semantic Specialization of Distributional Word Vectors,INC,E1,E1,,no
+ACL Anthology,D19-3003,2019,ALTER: Auxiliary Text Rewriting Tool for Natural Language Generation,INC,E1,E1,,no
+ACL Anthology,D19-3009,2019,EASSE: Easier Automatic Sentence Simplification Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,D19-5522,2019,"FASPell: A Fast, Adaptable, Simple, Powerful Chinese Spell Checker Based On DAE-Decoder Paradigm",E1,E1,E1,,no
+ACL Anthology,K19-1063,2019,Investigating Entity Knowledge in BERT with Simple Neural End-To-End Entity Linking,E1,E1,E1,,no
+ACL Anthology,K19-1067,2019,Incorporating Interlocutor-Aware Context into Response Generation on Multi-Party Chatbots,E1,E1,E1,,no
+ACL Anthology,K19-2003,2019,The ERG at MRP 2019: Radically Compositional Semantic Dependencies,E1,E1,E1,,no
+ACL Anthology,N19-1282,2019,Neural Constituency Parsing of Speech Transcripts,E1,E1,E1,,no
+ACL Anthology,N19-1317,2019,Complexity-Weighted Loss and Diverse Reranking for Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,N19-1348,2019,DiscoFuse: A Large-Scale Dataset for Discourse-Based Sentence Fusion,INC,E1,E1,,no
+ACL Anthology,N19-4015,2019,iComposer: An Automatic Songwriting System for Chinese Popular Music,E1,E1,E1,,no
+ACL Anthology,P19-1003,2019,Improving Multi-turn Dialogue Modelling with Utterance ReWriter,E1,E1,E1,,no
+ACL Anthology,P19-1037,2019,Neural Text Simplification of Clinical Letters with a Domain Specific Phrase Table,INC,INC,INC,OK,yes
+ACL Anthology,P19-1058,2019,Topic Tensor Network for Implicit Discourse Relation Recognition in Chinese,E1,E1,E1,,no
+ACL Anthology,P19-1109,2019,Complex Word Identification as a Sequence Labelling Task,E2,E2,E2,,no
+ACL Anthology,P19-1195,2019,Data-to-text Generation with Entity Modeling,E1,E1,E1,,no
+ACL Anthology,P19-1198,2019,Unsupervised Neural Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,P19-1230,2019,Head-Driven Phrase Structure Grammar Parsing on Penn Treebank,E1,E1,E1,,no
+ACL Anthology,P19-1331,2019,EditNTS: An Neural Programmer-Interpreter Model for Sentence Simplification through Explicit Editing,INC,INC,INC,OK,yes
+ACL Anthology,P19-1333,2019,Transforming Complex Sentences into a Semantic Hierarchy,INC,INC,INC,OK,yes
+ACL Anthology,P19-1465,2019,Simple and Effective Text Matching with Richer Alignment Features,E1,E1,E1,,no
+ACL Anthology,P19-1607,2019,Negative Lexically Constrained Decoding for Paraphrase Generation,INC,E1,E1,,no
+ACL Anthology,P19-1609,2019,Automatic Grammatical Error Correction for Sequence-to-sequence Text Generation: An Empirical Study,E1,E1,E1,,no
+ACL Anthology,P19-2012,2019,Long-Distance Dependencies Don’t Have to Be Long: Simplifying through Provably (Approximately) Optimal Permutations,INC,E1,E1,,no
+ACL Anthology,P19-2036,2019,Controllable Text Simplification with Lexical Constraint Loss,INC,INC,INC,OK,yes
+ACL Anthology,P19-3009,2019,An adaptable task-oriented dialog system for stand-alone embedded devices,E1,E1,E1,,no
+ACL Anthology,R19-1020,2019,Parallel Sentence Retrieval From Comparable Corpora for Biomedical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,R19-1033,2019,Sentence Simplification for Semantic Role Labelling and Information Extraction,INC,INC,INC,OK,yes
+ACL Anthology,R19-1083,2019,Inforex — a Collaborative Systemfor Text Corpora Annotation and Analysis Goes Open,E1,E1,E1,,no
+ACL Anthology,R19-1098,2019,Large-Scale Hierarchical Alignment for Data-driven Text Rewriting,INC,INC,INC,OK,yes
+ACL Anthology,R19-1131,2019,Automated Text Simplification as a Preprocessing Step for Machine Translation into an Under-resourced Language,INC,INC,INC,OK,yes
+ACL Anthology,R19-1145,2019,Towards Adaptive Text Summarization: How Does Compression Rate Affect Summary Readability of L2 Texts?,E1,E1,E1,,no
+ACL Anthology,R19-1146,2019,The Impact of Rule-Based Text Generation on the Quality of Abstractive Summaries,INC,E1,E1,,no
+ACL Anthology,S19-1032,2019,Generating Animations from Screenplays,INC,E1,E1,,no
+ACL Anthology,U19-1023,2019,Neural Versus Non-Neural Text Simplification: A Case Study,INC,INC,INC,OK,yes
+ACL Anthology,W19-1417,2019,Ensemble Methods to Distinguish Mainland and Taiwan Chinese,E1,E1,E1,,no
+ACL Anthology,W19-2201,2019,Plain English Summarization of Contracts,E7,E7,E7,,no
+ACL Anthology,W19-2305,2019,Neural Text Simplification in Low-Resource Conditions Using Weak Supervision,INC,INC,INC,OK,yes
+ACL Anthology,W19-2402,2019,Character Identification Refined: A Proposal,E1,E1,E1,,no
+ACL Anthology,W19-3636,2019,Polysemous Language in Child Directed Speech,E1,E1,E1,,no
+ACL Anthology,W19-3656,2019,Cross-Sentence Transformations in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W19-4024,2019,Comparative judgments are more consistent than binary classification for labelling word complexity,E2,E2,E2,,no
+ACL Anthology,W19-4444,2019,"Metaphors in Text Simplification: To change or not to change, that is the question",INC,INC,INC,OK,yes
+ACL Anthology,W19-5033,2019,Simplification-induced transformations: typology and some characteristics,INC,INC,INC,OK,yes
+ACL Anthology,W19-6111,2019,Comparing the Performance of Feature Representations for the Categorization of the Easy-to-Read Variety vs Standard Language,INC,E2,E2,,no
+ACL Anthology,W19-8615,2019,MinWikiSplit: A Sentence Splitting Corpus with Minimal Propositions,INC,INC,INC,OK,yes
+ACL Anthology,W19-8634,2019,Personalized Substitution Ranking for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,W19-8662,2019,DisSim: A Discourse-Aware Syntactic Text Simplification Framework for English and German,INC,INC,INC,OK,yes
+ACL Anthology,2020.aacl-demo.1,2020,AMesure: A Web Platform to Assist the Clear Writing of Administrative Texts,INC,E2,E2,,no
+ACL Anthology,2020.aacl-main.19,2020,Transformer-based Approach for Predicting Chemical Compound Structures,E1,E1,E1,,no
+ACL Anthology,2020.aacl-main.82,2020,Recipe Instruction Semantics Corpus (RISeC): Resolving Semantic Structure and Zero Anaphora in Recipes,E1,E1,E1,,no
+ACL Anthology,2020.aacl-srw.22,2020,"Text Simplification with Reinforcement Learning Using Supervised Rewards on Grammaticality, Meaning Preservation, and Simplicity",INC,INC,INC,OK,yes
+ACL Anthology,2020.acl-demos.37,2020,"MMPE: A Multi-Modal Interface using Handwriting, Touch Reordering, and Speech Commands for Post-Editing Machine Translation",E1,E1,E1,,no
+ACL Anthology,2020.acl-main.100,2020,Expertise Style Transfer: A New Task Towards Better Communication between Experts and Laymen,INC,INC,INC,OK,yes
+ACL Anthology,2020.acl-main.234,2020,What is Learned in Visually Grounded Neural Syntax Acquisition,E1,E1,E1,,no
+ACL Anthology,2020.acl-main.424,2020,ASSET: A Dataset for Tuning and Evaluation of Sentence Simplification Models with Multiple Rewriting Transformations,INC,INC,INC,OK,yes
+ACL Anthology,2020.acl-main.481,2020,PeTra: A Sparsely Supervised Memory Model for People Tracking,E1,E1,E1,,no
+ACL Anthology,2020.acl-main.707,2020,Iterative Edit-Based Unsupervised Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.acl-main.709,2020,Neural CRF Model for Sentence Alignment in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.ccl-1.108,2020,Reusable Phrase Extraction Based on Syntactic Parsing,INC,E1,E1,,no
+ACL Anthology,2020.cl-1.4,2020,Data-Driven Sentence Simplification: Survey and Benchmark,E4,E4,E4,,no
+ACL Anthology,2020.codi-1.14,2020,Extending Implicit Discourse Relation Recognition to the PDTB-3,E1,E1,E1,,no
+ACL Anthology,2020.codi-1.7,2020,Contextualized Embeddings for Connective Disambiguation in Shallow Discourse Parsing,E1,E1,E1,,no
+ACL Anthology,2020.cogalex-1.9,2020,Leveraging Contextual Embeddings and Idiom Principle for Detecting Idiomaticity in Potentially Idiomatic Expressions,INC,E1,E1,,no
+ACL Anthology,2020.coling-main.118,2020,Specializing Unsupervised Pretraining Models for Word-Level Semantic Similarity,INC,E1,E1,,no
+ACL Anthology,2020.coling-main.121,2020,On the Helpfulness of Document Context to Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.coling-main.122,2020,AutoMeTS: The Autocomplete for Medical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.coling-main.123,2020,Multi-Word Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.coling-main.191,2020,How Positive Are You: Text Style Transfer using Adaptive Style Embedding,E1,E1,E1,,no
+ACL Anthology,2020.coling-main.512,2020,"Using Eye-tracking Data to Predict the Readability of Brazilian Portuguese Sentences in Single-task, Multi-task and Sequential Transfer Learning Approaches",E5,E2,E2,,no
+ACL Anthology,2020.coling-main.536,2020,A Straightforward Approach to Narratologically Grounded Character Identification,E1,E1,E1,,no
+ACL Anthology,2020.coling-main.62,2020,French Biomedical Text Simplification: When Small and Precise Helps,INC,INC,INC,OK,yes
+ACL Anthology,2020.eamt-1.65,2020,Let MT simplify and speed up your Alignment for TM creation,INC,E1,E1,,no
+ACL Anthology,2020.emnlp-demos.15,2020,"The Language Interpretability Tool: Extensible, Interactive Visualizations and Analysis for NLP Models",E1,E1,E1,,no
+ACL Anthology,2020.emnlp-main.415,2020,Zero-Shot Crosslingual Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.emnlp-main.418,2020,Seq2Edits: Sequence Transduction Using Span-level Edit Operations,INC,INC,INC,OK,yes
+ACL Anthology,2020.emnlp-main.646,2020,TESA: A Task in Entity Semantic Aggregation for Abstractive Summarization,E1,E1,E1,,no
+ACL Anthology,2020.emnlp-main.67,2020,RiSAWOZ: A Large-Scale Multi-Domain Wizard-of-Oz Dataset with Rich Semantic Annotations for Task-Oriented Dialogue Modeling,E1,E1,E1,,no
+ACL Anthology,2020.emnlp-main.91,2020,Small but Mighty: New Benchmarks for Split and Rephrase,INC,INC,INC,OK,yes
+ACL Anthology,2020.fever-1.1,2020,Simple Compounded-Label Training for Fact Extraction and Verification,E1,E1,E1,,no
+ACL Anthology,2020.findings-emnlp.111,2020,FELIX: Flexible Text Editing Through Tagging and Insertion,INC,INC,INC,OK,yes
+ACL Anthology,2020.findings-emnlp.159,2020,Recurrent Inference in Text Editing,E1,E1,E1,,no
+ACL Anthology,2020.findings-emnlp.260,2020,A Concise Model for Multi-Criteria Chinese Word Segmentation with Transformer Encoder,E1,E1,E1,,no
+ACL Anthology,2020.icon-demos.17,2020,Automatic Translation of Complex English Sentences to Indian Sign Language Synthetic Video Animations,E1,E1,E1,,no
+ACL Anthology,2020.inlg-1.31,2020,BERT-Based Simplification of Japanese Sentence-Ending Predicates in Descriptive Text,INC,INC,INC,OK,yes
+ACL Anthology,2020.jeptalnrecital-recital.11,2020,Transformations syntaxiques entre niveaux de simplification dans le corpus Newsela (Syntactic transformations between simplification levels in the Newsela corpus),INC,INC,INC,X-lang,no
+ACL Anthology,2020.jeptalnrecital-recital.12,2020,La désambiguisation des abréviations du domaine médical (Disambiguation of abbreviations from the medical domain),E1,E1,E1,,no
+ACL Anthology,2020.jeptalnrecital-recital.5,2020,Analyse de la régulation de la longueur dans un système neuronal de compression de phrase : une étude du modèle LenInit (Investigating Length Regulation in a Sentence Compression Neural System : a Study on the LenInit Model),E1,E1,E1,,no
+ACL Anthology,2020.jeptalnrecital-recital.8,2020,"Simplification de textes : un état de l’art (Text simplification (State of the art) This paper presents the state of the art on text simplification, in particular the two main types of approaches, namely rule-based approaches and statistical approaches (or data-driven))",E4,E4,E4,,no
+ACL Anthology,2020.jeptalnrecital-taln.33,2020,Simplification automatique de texte dans un contexte de faibles ressources (Automatic Text Simplification : Approaching the Problem in Low Resource Settings for French),INC,INC,INC,X-lang,no
+ACL Anthology,2020.jeptalnrecital-taln.36,2020,Un corpus d’évaluation pour un système de simplification discursive (An Evaluation Corpus for Automatic Discourse Simplification),INC,INC,INC,X-lang,no
+ACL Anthology,2020.louhi-1.13,2020,Context-Aware Automatic Text Simplification of Health Materials in Low-Resource Domains,INC,INC,INC,OK,yes
+ACL Anthology,2020.louhi-1.2,2020,Simple Hierarchical Multi-Task Neural End-To-End Entity Linking for Biomedical Text,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.144,2020,Simplifying Coreference Chains for Dyslexic Children,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.169,2020,Alector: A Parallel Corpus of Simplified French Texts with Alignments of Misreadings by Poor and Dyslexic Readers,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.261,2020,Towards Entity Spaces,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.381,2020,Word Complexity Estimation for Japanese Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.399,2020,TRANSLIT: A Large-scale Name Transliteration Resource,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.404,2020,A Corpus for Automatic Readability Assessment and Text Simplification of German,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.428,2020,SimplifyUR: Unsupervised Lexical Text Simplification for Urdu,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.434,2020,COSTRA 1.0: A Dataset of Complex Sentence Transformations,E1,INC,E1,,no
+ACL Anthology,2020.lrec-1.545,2020,Detecting Multiword Expression Type Helps Lexical Complexity Assessment,E2,E2,E2,,no
+ACL Anthology,2020.lrec-1.577,2020,Controllable Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.686,2020,CombiNMT: An Exploration into Neural Text Simplification Models,INC,INC,INC,OK,yes
+ACL Anthology,2020.lrec-1.779,2020,Parallel Corpus for Japanese Spoken-to-Written Style Conversion,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.854,2020,TIARA: A Tool for Annotating Discourse Relations and Sentence Reordering,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.864,2020,CLDFBench: Give Your Cross-Linguistic Data a Lift,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.867,2020,RKorAPClient: An R Package for Accessing the German Reference Corpus DeReKo via KorAP,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.884,2020,EstNLTK 1.6: Remastered Estonian NLP Pipeline,E1,E1,E1,,no
+ACL Anthology,2020.lrec-1.887,2020,CoCo: A Tool for Automatically Assessing Conceptual Complexity of Texts,INC,E2,E2,,no
+ACL Anthology,2020.nlpcss-1.18,2020,Foreigner-directed speech is simpler than native-directed: Evidence from social media,E1,E1,E1,,no
+ACL Anthology,2020.nlptea-1.17,2020,SEMA: Text Simplification Evaluation through Semantic Alignment,INC,INC,INC,OK,yes
+ACL Anthology,2020.nuse-1.1,2020,New Insights into Cross-Document Event Coreference: Systematic Comparison and a Simplified Approach,E1,E1,E1,,no
+ACL Anthology,2020.paclic-1.25,2020,Enhancing Quality of Corpus Annotation: Construction of the Multi-Layer Corpus Annotation and Simplified Validation of the Corpus Annotation,E1,E1,E1,,no
+ACL Anthology,2020.readi-1.11,2020,A Lexical Simplification Tool for Promoting Health Literacy,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.12,2020,A multi-lingual and cross-domain analysis of features for text simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.14,2020,Coreference-Based Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.2,2020,Is it simpler? An Evaluation of an Aligned Corpus of Standard-Simple Sentences,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.3,2020,Incorporating Multiword Expressions in Phrase Complexity Estimation,E2,E2,E2,,no
+ACL Anthology,2020.readi-1.5,2020,Text Simplification to Help Individuals with Low Vision Read More Fluently,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.6,2020,Identifying Abstract and Concrete Words in French to Better Address Reading Difficulties,INC,E2,E2,,no
+ACL Anthology,2020.readi-1.7,2020,Benchmarking Data-driven Automatic Text Simplification for German,INC,INC,INC,OK,yes
+ACL Anthology,2020.readi-1.9,2020,CompLex — A New Corpus for Lexical Complexity Prediction from Likert Scale Data,E2,E2,E2,,no
+ACL Anthology,2020.semeval-1.215,2020,FPAI at SemEval-2020 Task 10: A Query Enhanced Model with RoBERTa for Emphasis Selection,E1,E1,E1,,no
+ACL Anthology,2020.starsem-1.15,2020,Learning Negation Scope from Syntactic Structure,E1,E1,E1,,no
+ACL Anthology,2020.starsem-1.6,2020,Semantic Structural Decomposition for Neural Machine Translation,INC,E1,INC,OK,yes
+ACL Anthology,2020.sustainlp-1.4,2020,End to End Binarized Neural Networks for Text Classification,E1,E1,E1,,no
+ACL Anthology,2020.tal-2.2,2020,Construction d’un corpus parallèle à partir de corpus comparables pour la simplification de textes médicaux en français [Building a parallel corpus from comparable corpora for French biomedical text simplification],INC,INC,INC,X-lang,no
+ACL Anthology,2020.trac-1.21,2020,Automatic Detection of Offensive Language in Social Media: Defining Linguistic Criteria to build a Mexican Spanish Dataset,E1,E1,E1,,no
+ACL Anthology,2020.winlp-1.17,2020,Enabling fast and correct typing in ‘Leichte Sprache’ (Easy Language),INC,E1,E1,,no
+ACL Anthology,2020.winlp-1.23,2020,Developing a Monolingual Sentence Simplification Corpus for Urdu,INC,INC,INC,OK,yes
+ACL Anthology,2020.winlp-1.36,2020,Multitask Models for Controlling the Complexity of Neural Machine Translation,E1,INC,INC,OK,yes
+ACL Anthology,2020.winlp-1.6,2020,SIMPLEX-PB 2.0: A Reliable Dataset for Lexical Simplification in Brazilian Portuguese,INC,INC,INC,OK,yes
+ACL Anthology,2021.acl-long.106,2021,On Finding the K-best Non-projective Dependency Trees,E1,E1,E1,,no
+ACL Anthology,2021.acl-long.199,2021,Multi-stage Pre-training over Simplified Multimodal Pre-training Models,E1,E1,E1,,no
+ACL Anthology,2021.acl-long.208,2021,The Limitations of Limited Context for Constituency Parsing,E1,E1,E1,,no
+ACL Anthology,2021.acl-long.498,2021,Keep It Simple: Unsupervised Simplification of Multi-Paragraph Text,INC,INC,INC,OK,yes
+ACL Anthology,2021.acl-long.531,2021,Neural semi-Markov CRF for Monolingual Word Alignment,INC,E1,E1,,no
+ACL Anthology,2021.acl-long.532,2021,Privacy at Scale: Introducing the PrivaSeer Corpus of Web Privacy Policies,E1,E1,E1,,no
+ACL Anthology,2021.acl-long.88,2021,Explainable Prediction of Text Complexity: The Missing Preliminaries for Text Simplification,E2,E2,E2,,no
+ACL Anthology,2021.acl-short.89,2021,A Simple Recipe for Multilingual Grammatical Error Correction,E1,E1,E1,,no
+ACL Anthology,2021.acl-short.9,2021,Video Paragraph Captioning as a Text Summarization Task,E1,E1,E1,,no
+ACL Anthology,2021.bea-1.2,2021,Text Simplification by Tagging,INC,INC,INC,OK,yes
+ACL Anthology,2021.bsnlp-1.8,2021,Creating an Aligned Russian Text Simplification Dataset from Language Learner Data,INC,INC,INC,OK,yes
+ACL Anthology,2021.cl-4.28,2021,The (Un)Suitability of Automatic Evaluation Metrics for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.clicit-1.19,2021,La produzione di testi semplificati di notiziari televisivi italiani destinati a persone con disturbi cognitivi acquisiti: un’integrazione tra metodi psicolinguistici e analisi automatiche(Implementing Simplified TV News Texts in Italian for People with Acquired Cognitive Disorders: Psycholinguistic Methods and Automatic Analyses),INC,E5,E5,,no
+ACL Anthology,2021.codi-main.12,2021,discopy: A Neural System for Shallow Discourse Parsing,E1,E1,E1,,no
+ACL Anthology,2021.conll-1.16,2021,Who’s on First?: Probing the Learning and Representation Capabilities of Language Models on Deterministic Closed Domains,E1,E1,E1,,no
+ACL Anthology,2021.conll-1.30,2021,Predicting Text Readability from Scrolling Interactions,INC,E2,E2,,no
+ACL Anthology,2021.eacl-demos.1,2021,Using and comparing Rhetorical Structure Theory parsers with rst-workbench,E1,E1,E1,,no
+ACL Anthology,2021.emnlp-main.106,2021,Focus on what matters: Applying Discourse Coherence Theory to Cross Document Coreference,E1,E1,E1,,no
+ACL Anthology,2021.emnlp-main.243,2021,The Power of Scale for Parameter-Efficient Prompt Tuning,E1,E1,E1,,no
+ACL Anthology,2021.emnlp-main.271,2021,Cost-effective End-to-end Information Extraction for Semi-structured Document Images,E1,E1,E1,,no
+ACL Anthology,2021.emnlp-main.500,2021,BiSECT: Learning to Split and Rephrase Sentences with Bitexts,INC,INC,INC,OK,yes
+ACL Anthology,2021.emnlp-main.507,2021,Structure-aware Fine-tuning of Sequence-to-sequence Transformers for Transition-based AMR Parsing,E1,E1,E1,,no
+ACL Anthology,2021.emnlp-main.630,2021,"Document-Level Text Simplification: Dataset, Criteria and Baseline",INC,INC,INC,OK,yes
+ACL Anthology,2021.emnlp-main.776,2021,HypMix: Hyperbolic Interpolative Data Augmentation,E1,E1,E1,,no
+ACL Anthology,2021.findings-acl.233,2021,Automatic Text Simplification for Social Good: Progress and Challenges,INC,E4,E4,,no
+ACL Anthology,2021.findings-acl.330,2021,A Non-Autoregressive Edit-Based Approach to Controllable Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.findings-acl.455,2021,Elaborative Simplification: Content Addition and Explanation Generation in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.findings-acl.77,2021,Investigating Text Simplification Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,2021.findings-emnlp.174,2021,Natural SQL: Making SQL Easier to Infer from Natural Language Specifications,E1,E1,E1,,no
+ACL Anthology,2021.findings-emnlp.204,2021,REBEL: Relation Extraction By End-to-end Language generation,E1,E1,E1,,no
+ACL Anthology,2021.findings-emnlp.22,2021,An Unsupervised Method for Building Sentence Simplification Corpora in Multiple Languages,INC,INC,INC,OK,yes
+ACL Anthology,2021.findings-emnlp.25,2021,Discourse-Based Sentence Splitting,INC,INC,INC,OK,yes
+ACL Anthology,2021.findings-emnlp.312,2021,Post-Editing Extractive Summaries by Definiteness Prediction,E1,E1,E1,,no
+ACL Anthology,2021.findings-emnlp.343,2021,How May I Help You? Using Neural Text Simplification to Improve Downstream NLP Tasks,INC,INC,INC,OK,yes
+ACL Anthology,2021.gem-1.1,2021,Flesch-Kincaid is Not a Text Simplification Evaluation Metric,INC,INC,INC,OK,yes
+ACL Anthology,2021.gem-1.14,2021,SimpleNER Sentence Simplification System for GEM 2021,INC,INC,INC,OK,yes
+ACL Anthology,2021.icon-main.81,2021,FinRead: A Transfer Learning Based Tool to Assess Readability of Definitions of Financial Terms,E1,E2,E2,,no
+ACL Anthology,2021.inlg-1.38,2021,Controllable Sentence Simplification with a Unified Text-to-Text Transfer Transformer,INC,INC,INC,OK,yes
+ACL Anthology,2021.inlg-1.9,2021,Multi-Sentence Knowledge Selection in Open-Domain Dialogue,E1,E1,E1,,no
+ACL Anthology,2021.insights-1.19,2021,Challenging the Semi-Supervised VAE Framework for Text Classification,E1,E1,E1,,no
+ACL Anthology,2021.jeptalnrecital-taln.30,2021,Simplification automatique de textes biomédicaux en français: lorsque des données précises de petite taille aident (French Biomedical Text Simplification : When Small and Precise Helps ),INC,INC,INC,X-lang,no
+ACL Anthology,2021.jeptalnrecital-taln.8,2021,Vers la production automatique de sous-titres adaptés à l’affichage (Towards automatic adapted monolingual captioning),E1,E1,E1,,no
+ACL Anthology,2021.law-1.11,2021,Simplifying annotation of intersections in time normalization annotation: exploring syntactic and semantic validation,E1,E1,E1,,no
+ACL Anthology,2021.ltedi-1.7,2021,Finding Spoiler Bias in Tweets by Zero-shot Learning and Knowledge Distilling from Neural Text Simplification,INC,E1,E1,,no
+ACL Anthology,2021.mtsummit-at4ssl.5,2021,AVASAG: A German Sign Language Translation System for Public Services (short paper),E1,E1,E1,,no
+ACL Anthology,2021.naacl-main.103,2021,DuoRAT: Towards Simpler Text-to-SQL Models,E1,E1,E1,,no
+ACL Anthology,2021.naacl-main.265,2021,CREAD: Combined Resolution of Ellipses and Anaphora in Dialogues,E1,E1,E1,,no
+ACL Anthology,2021.naacl-main.277,2021,Controllable Text Simplification with Explicit Paraphrasing,INC,INC,INC,OK,yes
+ACL Anthology,2021.naacl-main.342,2021,SOCCER: An Information-Sparse Discourse State Tracking Collection in the Sports Commentary Domain,E1,E1,E1,,no
+ACL Anthology,2021.naacl-main.351,2021,Word Complexity is in the Eye of the Beholder,E2,INC,E2,,no
+ACL Anthology,2021.naacl-main.395,2021,Paragraph-level Simplification of Medical Texts,INC,INC,INC,OK,yes
+ACL Anthology,2021.naacl-main.55,2021,Identifying Helpful Sentences in Product Reviews,E1,E1,E1,,no
+ACL Anthology,2021.naacl-srw.6,2021,Parallel Text Alignment and Monolingual Parallel Corpus Creation from Philosophical Texts for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.newsum-1.16,2021,A New Dataset and Efficient Baselines for Document-level Text Simplification in German,INC,INC,INC,OK,yes
+ACL Anthology,2021.nlp4posimpact-1.3,2021,"Cartography of Natural Language Processing for Social Good (NLP4SG): Searching for Definitions, Statistics and White Spots",INC,E1,E1,,no
+ACL Anthology,2021.nlp4posimpact-1.7,2021,Automatic Sentence Simplification in Low Resource Settings for Urdu,INC,INC,INC,OK,yes
+ACL Anthology,2021.nodalida-main.26,2021,Synonym Replacement based on a Study of Basic-level Nouns in Swedish Texts of Different Complexity,INC,INC,INC,OK,yes
+ACL Anthology,2021.ranlp-1.121,2021,CLexIS2: A New Corpus for Complex Word Identification Research in Computing Studies,E2,E2,E2,,no
+ACL Anthology,2021.ranlp-1.135,2021,FrenLyS: A Tool for the Automatic Simplification of French General Language Texts,INC,INC,INC,OK,yes
+ACL Anthology,2021.ranlp-1.150,2021,Exploring German Multi-Level Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.ranlp-1.38,2021,A Syntax-Aware Edit-based System for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2021.ranlp-1.59,2021,Evaluation Datasets for Cross-lingual Semantic Textual Similarity,E1,E1,E1,,no
+ACL Anthology,2021.semeval-1.72,2021,DeepBlueAI at SemEval-2021 Task 1: Lexical Complexity Prediction with A Deep Ensemble Approach,E2,E2,E2,,no
+ACL Anthology,2021.semeval-1.77,2021,UPB at SemEval-2021 Task 1: Combining Deep Learning and Hand-Crafted Features for Lexical Complexity Prediction,E2,E2,E2,,no
+ACL Anthology,2021.semeval-1.80,2021,CSECU-DSG at SemEval-2021 Task 1: Fusion of Transformer Models for Lexical Complexity Prediction,E2,E2,E2,,no
+ACL Anthology,2021.semeval-1.85,2021,JUST-BLUE at SemEval-2021 Task 1: Predicting Lexical Complexity using BERT and RoBERTa Pre-trained Language Models,INC,E2,E2,,no
+ACL Anthology,2021.smp-1.5,2021,Dorabella Cipher as Musical Inspiration,E1,E1,E1,,no
+ACL Anthology,2021.textgraphs-1.10,2021,Improving Human Text Simplification with Sentence Fusion,INC,INC,INC,OK,yes
+ACL Anthology,2021.triton-1.17,2021,What Makes a Concept Complex? Measuring Conceptual Complexity as a Precursor for Text Simplification,INC,E2,E2,,no
+ACL Anthology,2021.wnut-1.1,2021,Text Simplification for Comprehension-based Question-Answering,INC,INC,INC,OK,yes
+ACL Anthology,2022.aacl-main.63,2022,Neural Readability Pairwise Ranking for Sentences in Italian Administrative Language,E1,INC,E2,,no
+ACL Anthology,2022.aacl-short.49,2022,Controllable Text Simplification with Deep Reinforcement Learning,INC,INC,INC,OK,yes
+ACL Anthology,2022.acl-demo.14,2022,"TS-ANNO: An Annotation Tool to Build, Annotate and Evaluate Text Simplification Corpora",INC,INC,INC,OK,yes
+ACL Anthology,2022.acl-long.328,2022,WikiDiverse: A Multimodal Entity Linking Dataset with Diversified Contextual Topics and Entity Types,E1,E1,E1,,no
+ACL Anthology,2022.acl-long.360,2022,PRIMERA: Pyramid-based Masked Sentence Pre-training for Multi-document Summarization,E1,E1,E1,,no
+ACL Anthology,2022.acl-long.506,2022,Evaluating Factuality in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.acl-long.514,2022,Few-shot Controllable Style Transfer for Low-Resource Multilingual Settings,E1,E1,E1,,no
+ACL Anthology,2022.acl-long.520,2022,An Imitation Learning Curriculum for Text Editing with Non-Autoregressive Models,INC,E1,INC,OK,yes
+ACL Anthology,2022.acl-long.564,2022,Revisiting Over-Smoothness in Text to Speech,E1,E1,E1,,no
+ACL Anthology,2022.acl-long.6,2022,Domain Adaptation in Multilingual and Multi-Domain Monolingual Settings for Complex Word Identification,E2,E2,E2,,no
+ACL Anthology,2022.acl-short.28,2022,Predicting Sentence Deletions for Text Simplification Using a Functional Discourse Structure,INC,INC,INC,OK,yes
+ACL Anthology,2022.bea-1.19,2022,Assessing sentence readability for German language learners with broad linguistic modeling or readability formulas: When do linguistic insights make a difference?,E1,E2,E2,,no
+ACL Anthology,2022.bea-1.24,2022,An Evaluation of Binary Comparative Lexical Complexity Models,INC,E2,E2,,no
+ACL Anthology,2022.case-1.5,2022,Improving Zero-Shot Event Extraction via Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.cl-2.7,2022,On Learning Interpreted Languages with Recurrent Models,E1,E1,E1,,no
+ACL Anthology,2022.codi-1.9,2022,Shallow Discourse Parsing for Open Information Extraction and Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.coling-1.313,2022,"Benchmarking Automated Clinical Language Simplification: Dataset, Algorithm, and Evaluation",INC,INC,INC,OK,yes
+ACL Anthology,2022.coling-1.529,2022,ALEXSIS-PT: A New Resource for Portuguese Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.coling-1.566,2022,Text Simplification of College Admissions Instructions: A Professionally Simplified and Verified Corpus,INC,INC,INC,OK,yes
+ACL Anthology,2022.coling-1.58,2022,Towards Enhancing Health Coaching Dialogue in Low-Resource Settings,E1,E1,E1,,no
+ACL Anthology,2022.coling-1.596,2022,SSR: Utilizing Simplified Stance Reasoning Process for Robust Stance Detection,E1,E1,E1,,no
+ACL Anthology,2022.coling-1.97,2022,Complicate Then Simplify: A Novel Way to Explore Pre-trained Models for Text Classification,INC,E1,E1,,no
+ACL Anthology,2022.conll-1.17,2022,Cognitive Simplification Operations Improve Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.dialdoc-1.8,2022,Graph-combined Coreference Resolution Methods on Conversational Machine Reading Comprehension with Pre-trained Language Model,E1,E1,E1,,no
+ACL Anthology,2022.eamt-1.33,2022,Towards Readability-Controlled Machine Translation of COVID-19 Texts,INC,INC,INC,X-short,no
+ACL Anthology,2022.eamt-1.43,2022,A Quality Estimation and Quality Evaluation Tool for the Translation Industry,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-demos.24,2022,Arabic Word-level Readability Visualization for Assisted Text Simplification,INC,E2,E2,,no
+ACL Anthology,2022.emnlp-demos.35,2022,FALTE: A Toolkit for Fine-grained Annotation for Long Text Evaluation,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-industry.46,2022,Fact Checking Machine Generated Text with Dependency Trees,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-main.121,2022,Linguistic Corpus Annotation for Automatic Text Simplification Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,2022.emnlp-main.204,2022,"R2F: A General Retrieval, Reading and Fusion Framework for Document-level Natural Language Inference",E1,E1,E1,,no
+ACL Anthology,2022.emnlp-main.320,2022,McQueen: a Benchmark for Multimodal Conversational Query Rewrite,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-main.416,2022,CEFR-Based Sentence Difficulty Annotation and Assessment,E2,E2,E2,,no
+ACL Anthology,2022.emnlp-main.678,2022,Improving Iterative Text Revision by Learning Where to Edit from Other Revision Tasks,INC,E1,E1,,no
+ACL Anthology,2022.emnlp-main.696,2022,Dictionary-Assisted Supervised Contrastive Learning,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-main.724,2022,Making Science Simple: Corpora for the Lay Summarisation of Scientific Literature,E7,E7,E7,,no
+ACL Anthology,2022.emnlp-main.735,2022,Simplified Graph Learning for Inductive Short Text Classification,E1,E1,E1,,no
+ACL Anthology,2022.emnlp-main.757,2022,Semantic Simplification for Sentiment Classification,INC,E1,E1,,no
+ACL Anthology,2022.emnlp-main.815,2022,Model Criticism for Long-Form Text Generation,E1,E1,E1,,no
+ACL Anthology,2022.eurali-1.3,2022,Semiautomatic Speech Alignment for Under-Resourced Languages,E1,E1,E1,,no
+ACL Anthology,2022.findings-acl.294,2022,Probing Factually Grounded Content Transfer with Factual Ablation,E1,E1,E1,,no
+ACL Anthology,2022.findings-acl.309,2022,Word Segmentation by Separation Inference for East Asian Languages,E1,E1,E1,,no
+ACL Anthology,2022.findings-acl.77,2022,GRS: Combining Generation and Revision in Unsupervised Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.findings-emnlp.133,2022,Knowledge-augmented Self-training of A Question Rewriter for Conversational Knowledge Base Question Answering,E1,E1,E1,,no
+ACL Anthology,2022.findings-emnlp.17,2022,Dialogue Meaning Representation for Task-Oriented Dialogue Systems,E1,E1,E1,,no
+ACL Anthology,2022.findings-emnlp.179,2022,MAGMA – Multimodal Augmentation of Generative Models through Adapter-based Finetuning,E1,E1,E1,,no
+ACL Anthology,2022.findings-emnlp.362,2022,Structural Contrastive Representation Learning for Zero-shot Multi-label Text Classification,E1,E1,E1,,no
+ACL Anthology,2022.findings-naacl.161,2022,Controllable Sentence Simplification via Operation Classification,INC,INC,INC,OK,yes
+ACL Anthology,2022.findings-naacl.27,2022,One Size Does Not Fit All: The Case for Personalised Word Complexity Models,E2,E2,E2,,no
+ACL Anthology,2022.flp-1.14,2022,Food for Thought: How can we exploit contextual embeddings in the translation of idiomatic expressions?,E1,E1,E1,,no
+ACL Anthology,2022.gem-1.13,2022,Enhancing and Evaluating the Grammatical Framework Approach to Logic-to-Text Generation,E1,E1,E1,,no
+ACL Anthology,2022.germeval-1.6,2022,Pseudo-Labels Are All You Need,INC,E2,E2,,no
+ACL Anthology,2022.icon-main.22,2022,SConE:Contextual Relevance based Significant CompoNent Extraction from Contracts,E1,E1,E1,,no
+ACL Anthology,2022.in2writing-1.7,2022,Text Revision by On-the-Fly Representation Optimization,INC,INC,INC,X-short,no
+ACL Anthology,2022.inlg-genchal.10,2022,Reproducibility of Exploring Neural Text Simplification Models: A Review,INC,INC,INC,OK,yes
+ACL Anthology,2022.inlg-genchal.12,2022,Reproducing a Manual Evaluation of the Simplicity of Text Simplification System Outputs,INC,INC,INC,OK,yes
+ACL Anthology,2022.isa-1.11,2022,Simplifying Semantic Annotations of SMCalFlow,E1,E1,E1,,no
+ACL Anthology,2022.isa-1.5,2022,Event Sequencing Annotation with TIE-ML,E1,E1,E1,,no
+ACL Anthology,2022.jeptalnrecital-recital.9,2022,Une chaîne de traitements pour la simplification automatique de la parole et sa traduction automatique vers des pictogrammes (Simplification and automatic translation of speech into pictograms ),INC,INC,INC,X-lang,no
+ACL Anthology,2022.jeptalnrecital-taln.11,2022,Identification of complex words and passages in medical documents in French,E1,E2,E2,,no
+ACL Anthology,2022.jeptalnrecital-taln.44,2022,Encouraging Neural Machine Translation to Satisfy Terminology Constraints.,E1,E1,E1,,no
+ACL Anthology,2022.jeptalnrecital-taln.47,2022,"Evaluation of Automatic Text Simplification: Where are we now, where should we go from here",E4,E4,E4,,no
+ACL Anthology,2022.louhi-1.3,2022,Can Current Explainability Help Provide References in Clinical Notes to Support Humans Annotate Medical Codes?,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.130,2022,FABRA: French Aggregator-Based Readability Assessment toolkit,E2,E2,E2,,no
+ACL Anthology,2022.lrec-1.176,2022,MUSS: Multilingual Unsupervised Sentence Simplification by Mining Paraphrases,INC,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.263,2022,MOTIF: Contextualized Images for Complex Words to Improve Human Reading,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.288,2022,Klexikon: A German Dataset for Joint Summarization and Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.331,2022,Simple TICO-19: A Dataset for Joint Translation and Simplification of COVID-19 Texts,INC,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.383,2022,ALEXSIS: A Dataset for Lexical Simplification in Spanish,INC,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.493,2022,HECTOR: A Hybrid TExt SimplifiCation TOol for Raw Texts in French,INC,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.498,2022,Automating Idea Unit Segmentation and Alignment for Assessing Reading Comprehension via Summary Protocol Analysis,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.514,2022,Tracing Syntactic Change in the Scientific Genre: Two Universal Dependency-parsed Diachronic Corpora of Scientific English and German,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.604,2022,CWID-hi: A Dataset for Complex Word Identification in Hindi Text,E2,E2,E2,,no
+ACL Anthology,2022.lrec-1.656,2022,Recurrent Neural Networks with Mixed Hierarchical Structures and EM Algorithm for Natural Language Processing,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.658,2022,GerCCT: An Annotated Corpus for Mining Arguments in German Tweets on Climate Change,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.726,2022,A Benchmark Dataset for Multi-Level Complexity-Controllable Machine Translation,E1,INC,INC,OK,yes
+ACL Anthology,2022.lrec-1.732,2022,Multimodal Negotiation Corpus with Various Subjective Assessments for Social-Psychological Outcome Prediction from Non-Verbal Cues,E1,E1,E1,,no
+ACL Anthology,2022.lrec-1.84,2022,Placing M-Phasis on the Plurality of Hate: A Feature-Based Corpus of Hate Online,E1,E1,E1,,no
+ACL Anthology,2022.mia-1.6,2022,Complex Word Identification in Vietnamese: Towards Vietnamese Text Simplification,E2,E2,E2,,no
+ACL Anthology,2022.mwe-1.9,2022,Automatic Detection of Difficulty of French Medical Sequences in Context,E1,E2,E2,,no
+ACL Anthology,2022.naacl-main.289,2022,Bi-SimCut: A Simple Strategy for Boosting Neural Machine Translation,E1,E1,E1,,no
+ACL Anthology,2022.naacl-tutorials.1,2022,Text Generation with Text-Editing Models,INC,E3,E3,,no
+ACL Anthology,2022.nllp-1.28,2022,Text Simplification for Legal Domain: Insights and Challenges,INC,INC,INC,OK,yes
+ACL Anthology,2022.readi-1.4,2022,A Multilingual Simplified Language News Corpus,INC,INC,INC,OK,yes
+ACL Anthology,2022.readi-1.5,2022,The Swedish Simplification Toolkit: Designed with Target Audiences in Mind,INC,INC,INC,OK,yes
+ACL Anthology,2022.readi-1.6,2022,HIBOU: an eBook to improve Text Comprehension and Reading Fluency for Beginning Readers of French,E5,E5,E5,,no
+ACL Anthology,2022.readi-1.8,2022,Open corpora and toolkit for assessing text readability in French,INC,E2,E2,,no
+ACL Anthology,2022.rocling-1.34,2022,Building an Enhanced Autoregressive Document Retriever Leveraging Supervised Contrastive Learning,E1,E1,E1,,no
+ACL Anthology,2022.rocling-1.7,2022,Is Character Trigram Overlapping Ratio Still the Best Similarity Measure for Aligning Sentences in a Paraphrased Corpus?,INC,INC,INC,OK,yes
+ACL Anthology,2022.sdp-1.8,2022,Identifying Medical Paraphrases in Scientific versus Popularization Texts in French for Laypeople Understanding,E1,INC,INC,OK,yes
+ACL Anthology,2022.sigdial-1.29,2022,AARGH! End-to-end Retrieval-Generation for Task-Oriented Dialog,E1,E1,E1,,no
+ACL Anthology,2022.slpat-1.7,2022,On the Ethical Considerations of Text Simplification,E4,E4,E4,,no
+ACL Anthology,2022.term-1.2,2022,Knowledge Representation and Language Simplification of Human Rights,INC,E3,E3,,no
+ACL Anthology,2022.tsar-1.1,2022,The Fewer Splits are Better: Deconstructing Readability in Sentence Splitting,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.11,2022,A Dataset of Word-Complexity Judgements from Deaf and Hard-of-Hearing Adults for Text Simplification,INC,E2,E2,,no
+ACL Anthology,2022.tsar-1.12,2022,(Psycho-)Linguistic Features Meet Transformer Models for Improved Explainable and Controllable Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.13,2022,Lexically Constrained Decoding with Edit Operation Prediction for Controllable Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.14,2022,An Investigation into the Effect of Control Tokens on Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.15,2022,Divide-and-Conquer Text Simplification by Scalable Data Enhancement,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.16,2022,Improving Text Simplification with Factuality Error Detection,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.17,2022,JADES: New Text Simplification Dataset in Japanese Targeted at Non-Native Speakers,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.19,2022,Controllable Lexical Simplification for English,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.2,2022,Parallel Corpus Filtering for Japanese Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.21,2022,CILS at TSAR-2022 Shared Task: Investigating the Applicability of Lexical Substitution Methods for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.23,2022,UoM&MMU at TSAR-2022 Shared Task: Prompt Learning for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.24,2022,"PolyU-CBS at TSAR-2022 Shared Task: A Simple, Rank-Based Method for Complex Word Substitution in Two Steps",INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.25,2022,CENTAL at TSAR-2022 Shared Task: How Does Context Impact BERT-Generated Substitutions for Lexical Simplification?,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.26,2022,teamPN at TSAR-2022 Shared Task: Lexical Simplification using Multi-Level and Modular Approach,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.27,2022,MANTIS at TSAR-2022 Shared Task: Improved Unsupervised Lexical Simplification with Pretrained Encoders,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.28,2022,UniHD at TSAR-2022 Shared Task: Is Compute All We Need for Lexical Simplification?,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.29,2022,RCML at TSAR-2022 Shared Task: Lexical Simplification With Modular Substitution Candidate Ranking,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.3,2022,Patient-friendly Clinical Notes: Towards a new Text Simplification Dataset,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.30,2022,GMU-WLV at TSAR-2022 Shared Task: Evaluating Lexical Simplification Models,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.31,2022,Findings of the TSAR-2022 Shared Task on Multilingual Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.4,2022,Target-Level Sentence Simplification as Controlled Paraphrasing,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.5,2022,Conciseness: An Overlooked Language Task,E1,E1,E1,,no
+ACL Anthology,2022.tsar-1.8,2022,IrekiaLFes: a New Open Benchmark and Baseline Systems for Spanish Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2022.tsar-1.9,2022,Lexical Simplification in Foreign Language Learning: Creating Pedagogically Suitable Simplified Example Sentences,INC,INC,INC,OK,yes
+ACL Anthology,2022.wanlp-1.5,2022,Towards Arabic Sentence Simplification via Classification and Generative Approaches,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-industry.31,2023,An efficient method for Natural Language Querying on Structured Data,E1,E1,E1,,no
+ACL Anthology,2023.acl-long.103,2023,"Cross-lingual Science Journalism: Select, Simplify and Rewrite Summaries for Non-expert Readers",INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.257,2023,Movie101: A New Movie Understanding Benchmark,E1,E1,E1,,no
+ACL Anthology,2023.acl-long.269,2023,Revisiting non-English Text Simplification: A Unified Multilingual Benchmark,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.312,2023,Open-Domain Hierarchical Event Schema Induction by Incremental Prompting and Verification,E1,E1,E1,,no
+ACL Anthology,2023.acl-long.336,2023,TOME: A Two-stage Approach for Model-based Retrieval,E1,E1,E1,,no
+ACL Anthology,2023.acl-long.462,2023,A New Dataset and Empirical Study for Sentence Simplification in Chinese,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.486,2023,"Conflicts, Villains, Resolutions: Towards models of Narrative Media Framing",E1,E1,E1,,no
+ACL Anthology,2023.acl-long.552,2023,SIMSUM: Document-level Text Simplification via Simultaneous Summarization,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.596,2023,SWiPE: A Dataset for Document-Level Simplification of Wikipedia Pages,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.872,2023,UnitY: Two-pass Direct Speech-to-speech Translation with Discrete Units,E1,E1,E1,,no
+ACL Anthology,2023.acl-long.905,2023,LENS: A Learnable Evaluation Metric for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-long.908,2023,DEplain: A German Parallel Corpus with Intralingual Translations into Plain Language for Sentence and Document Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-short.119,2023,"Summarizing, Simplifying, and Synthesizing Medical Evidence using GPT-3 (with Varying Success)",INC,INC,INC,OK,yes
+ACL Anthology,2023.acl-srw.30,2023,Probing for Hyperbole in Pre-Trained Language Models,E1,E1,E1,,no
+ACL Anthology,2023.arabicnlp-1.35,2023,Simplify: Automatic Arabic Sentence Simplification using Word Embeddings,INC,INC,INC,OK,yes
+ACL Anthology,2023.bea-1.33,2023,ALEXSIS+: Improving Substitute Generation and Selection for Lexical Simplification with Information Retrieval,INC,INC,INC,OK,yes
+ACL Anthology,2023.bea-1.37,2023,Hybrid Models for Sentence Readability Assessment,E2,E2,E2,,no
+ACL Anthology,2023.bea-1.40,2023,Japanese Lexical Complexity for Non-Native Readers: A New Dataset,E1,E2,E2,,no
+ACL Anthology,2023.bea-1.42,2023,“Geen makkie”: Interpretable Classification and Simplification of Dutch Text Complexity,INC,INC,INC,OK,yes
+ACL Anthology,2023.bionlp-1.60,2023,VBD-NLP at BioLaySumm Task 1: Explicit and Implicit Key Information Selection for Lay Summarization on Biomedical Long Documents,E7,E7,E7,,no
+ACL Anthology,2023.bionlp-1.63,2023,"Pathology Dynamics at BioLaySumm: the trade-off between Readability, Relevance, and Factuality in Lay Summarization",E7,E7,E7,,no
+ACL Anthology,2023.bionlp-1.69,2023,ISIKSumm at BioLaySumm Task 1: BART-based Summarization System Enhanced with Bio-Entity Labels,E7,E7,E7,,no
+ACL Anthology,2023.bsnlp-1.9,2023,Automatic text simplification of Russian texts using control tokens,INC,INC,INC,OK,yes
+ACL Anthology,2023.clicit-1.23,2023,"Processing Effort During Reading Texts in Young Adults: Text Simplification, Readability Assessment and Preliminary Eye-tracking Data",E5,E5,E5,,no
+ACL Anthology,2023.clicit-1.37,2023,Simplifying Administrative Texts for Italian L2 Readers with Controllable Transformers Models: A Data-driven Approach,INC,INC,INC,OK,yes
+ACL Anthology,2023.clicit-1.39,2023,Is It Really That Simple? Prompting Large Language Models for Automatic Text Simplification in Italian,INC,INC,INC,OK,yes
+ACL Anthology,2023.clinicalnlp-1.46,2023,Pre-trained language models in Spanish for health insurance coverage,E1,E1,E1,,no
+ACL Anthology,2023.codi-1.23,2023,APA-RST: A Text Simplification Corpus with RST Annotations,INC,INC,INC,OK,yes
+ACL Anthology,2023.crowdmt-1.3,2023,Creating a parallel Finnish-Easy Finnish dataset from news articles,INC,INC,INC,OK,yes
+ACL Anthology,2023.eacl-demo.29,2023,ferret: a Framework for Benchmarking Explainers on Transformers,E1,E1,E1,,no
+ACL Anthology,2023.eacl-main.117,2023,Augmenting Pre-trained Language Models with QA-Memory for Open-Domain Question Answering,E1,E1,E1,,no
+ACL Anthology,2023.eacl-main.3,2023,Exploiting Summarization Data to Help Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.eacl-main.70,2023,Document-Level Planning for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.eacl-main.85,2023,K-hop neighbourhood regularization for few-shot learning on graphs: A case study of text classification,E1,E1,E1,,no
+ACL Anthology,2023.eacl-srw.4,2023,GAP-Gen: Guided Automatic Python Code Generation,E1,E1,E1,,no
+ACL Anthology,2023.eacl-srw.8,2023,Improving and Simplifying Template-Based Named Entity Recognition,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-demo.24,2023,RobustQA: A Framework for Adversarial Text Generation Analysis on Question Answering Systems,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-demo.30,2023,"Thresh: A Unified, Customizable and Deployable Platform for Fine-Grained Text Evaluation",E1,E1,E1,,no
+ACL Anthology,2023.emnlp-demo.9,2023,ConvLab-3: A Flexible Dialogue System Toolkit Based on a Unified Data Format,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-main.1037,2023,Multilingual Simplification of Medical Texts,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.211,2023,Dancing Between Success and Failure: Edit-level Simplification Evaluation using SALSA,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.218,2023,On the Automatic Generation and Simplification of Children’s Stories,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.233,2023,Selective Labeling: How to Radically Lower Data-Labeling Costs for Document Extraction Models,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-main.279,2023,DecoMT: Decomposed Prompting for Machine Translation Between Related Languages using Large Language Models,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-main.336,2023,Elaborative Simplification as Implicit Questions Under Discussion,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.484,2023,Training Simultaneous Speech Translation with Robust and Random Wait-k-Tokens Strategy,E1,E1,E1,,no
+ACL Anthology,2023.emnlp-main.543,2023,Evaluation Metrics in the Era of GPT-4: Reliably Evaluating Large Language Models on Sequence to Sequence Tasks,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.619,2023,Reducing Sequence Length by Predicting Edit Spans with Large Language Models,INC,E1,E1,,no
+ACL Anthology,2023.emnlp-main.739,2023,Simplicity Level Estimate (SLE): A Learned Reference-Less Metric for Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.76,2023,‘Don’t Get Too Technical with Me’: A Discourse Structure-Based Framework for Automatic Science Journalism,E7,E7,E7,,no
+ACL Anthology,2023.emnlp-main.790,2023,Controlling Pre-trained Language Models for Grade-Specific Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.821,2023,BLESS: Benchmarking Large Language Models on Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.emnlp-main.902,2023,Hi-ArG: Exploring the Integration of Hierarchical Argumentation Graphs in Language Pretraining,E1,E1,E1,,no
+ACL Anthology,2023.findings-acl.172,2023,Exploring Variation of Results from Different Experimental Conditions,INC,E1,E1,,no
+ACL Anthology,2023.findings-acl.292,2023,"Unified Language Representation for Question Answering over Text, Tables, and Images",E1,E1,E1,,no
+ACL Anthology,2023.findings-acl.353,2023,Rethinking Document-Level Relation Extraction: A Reality Check,E1,E1,E1,,no
+ACL Anthology,2023.findings-acl.595,2023,Teaching the Pre-trained Model to Generate Simple Texts for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-acl.710,2023,Discourse Analysis via Questions and Answers: Parsing Dependency Structures of Questions Under Discussion,INC,E1,E1,,no
+ACL Anthology,2023.findings-acl.74,2023,Language Models for German Text Simplification: Overcoming Parallel Data Scarcity through Style-specific Pre-training,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-acl.805,2023,"Revisiting the Architectures like Pointer Networks to Efficiently Improve the Next Word Distribution, Summarization Factuality, and Beyond",E1,E1,E1,,no
+ACL Anthology,2023.findings-acl.834,2023,Context-Aware Document Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-acl.838,2023,Towards Reference-free Text Simplification Evaluation with a BERT Siamese Network Architecture,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-eacl.135,2023,Prompt-based Learning for Text Readability Assessment,E2,E2,E2,,no
+ACL Anthology,2023.findings-eacl.144,2023,Data Augmentation for Radiology Report Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-eacl.27,2023,Gauging the Gap Between Human and Machine Text Simplification Through Analytical Evaluation of Simplification Strategies and Errors,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-eacl.80,2023,NapSS: Paragraph-level Medical Text Simplification via Narrative Prompting and Sentence-matching Summarization,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-emnlp.322,2023,Medical Text Simplification: Optimizing for Readability with Unlikelihood Training and Reranked Beam Search Decoding,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-emnlp.385,2023,Towards a Unified Framework for Reference Retrieval and Related Work Generation,E1,E1,E1,,no
+ACL Anthology,2023.findings-emnlp.510,2023,End-to-End Autoregressive Retrieval via Bootstrapping for Smart Reply Systems,E1,E1,E1,,no
+ACL Anthology,2023.findings-emnlp.627,2023,Unsupervised Lexical Simplification with Context Augmentation,INC,INC,INC,OK,yes
+ACL Anthology,2023.findings-emnlp.939,2023,VISIT: Visualizing and Interpreting the Semantic Information Flow of Transformers,INC,E1,E1,,no
+ACL Anthology,2023.gem-1.15,2023,Context and Literacy Aware Learnable Metric for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.gem-1.18,2023,Flesch or Fumble? Evaluating Readability Standard Alignment of Instruction-Tuned Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2023.genbench-1.1,2023,90% F1 Score in Relation Triple Extraction: Is it Real?,E1,E1,E1,,no
+ACL Anthology,2023.gwc-1.26,2023,Reusing the Danish WordNet for a New Central Word Register for Danish - a Project Report,E1,E1,E1,,no
+ACL Anthology,2023.icnlsp-1.12,2023,"Simple, Simpler and Beyond: A Fine-Tuning BERT-Based Approach to Enhance Sentence Complexity Assessment for Text Simplification",E2,E2,E2,,no
+ACL Anthology,2023.icon-1.46,2023,CASM - Context and Something More in Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.icon-1.47,2023,Improving the Evaluation of NLP Approaches for Scientific Text Annotation with Ontology Embedding-Based Semantic Similarity Metrics,INC,E1,E1,,no
+ACL Anthology,2023.inlg-genchal.17,2023,Darbarer @ AutoMin2023: Transcription simplification for concise minute generation from multi-party conversations,INC,E7,E7,,no
+ACL Anthology,2023.inlg-main.15,2023,Beyond the Bias: Unveiling the Quality of Implicit Causality Prompt Continuations in Language Models,E1,E1,E1,,no
+ACL Anthology,2023.inlg-main.18,2023,Metric-Based In-context Learning: A Case Study in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.jeptalnrecital-international.5,2023,Annotation Linguistique pour l’Évaluation de la Simplification Automatique de Textes,INC,INC,INC,X-lang,no
+ACL Anthology,2023.jeptalnrecital-long.7,2023,Évaluation d’un générateur automatique de reformulations médicales,E1,INC,INC,X-lang,no
+ACL Anthology,2023.konvens-main.14,2023,Exploring Automatic Text Simplification of German Narrative Documents,INC,INC,INC,OK,yes
+ACL Anthology,2023.konvens-main.6,2023,Data and Approaches for German Text simplification – towards an Accessibility-enhanced Communication,INC,INC,INC,OK,yes
+ACL Anthology,2023.mmnlg-1.8,2023,Better Translation + Split and Generate for Multilingual RDF-to-Text (WebNLG 2023),E1,E1,E1,,no
+ACL Anthology,2023.mtsummit-users.5,2023,Machine Translation Implementation in Automatic Subtitling from a Subtitlers’ Perspective,E1,E1,E1,,no
+ACL Anthology,2023.newsum-1.3,2023,SimCSum: Joint Learning of Simplification and Cross-lingual Summarization for Cross-lingual Science Journalism,INC,INC,INC,OK,yes
+ACL Anthology,2023.newsum-1.7,2023,From Sparse to Dense: GPT-4 Summarization with Chain of Density Prompting,E1,E1,E1,,no
+ACL Anthology,2023.nodalida-1.13,2023,Constructing Pseudo-parallel Swedish Sentence Corpora for Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.ranlp-1.100,2023,Does the “Most Sinfully Decadent Cake Ever” Taste Good? Answering Yes/No Questions from Figurative Contexts,E1,E1,E1,,no
+ACL Anthology,2023.ranlp-1.120,2023,LeSS: A Computationally-Light Lexical Simplifier for Spanish,INC,INC,INC,OK,yes
+ACL Anthology,2023.ranlp-1.36,2023,A Review of Research-Based Automatic Text Simplification Tools,E4,E4,E4,,no
+ACL Anthology,2023.ranlp-1.66,2023,Simultaneous Interpreting as a Noisy Channel: How Much Information Gets Through,E1,E1,E1,,no
+ACL Anthology,2023.ranlp-1.97,2023,huPWKP: A Hungarian Text Simplification Corpus,INC,INC,INC,OK,yes
+ACL Anthology,2023.semeval-1.114,2023,garNER at SemEval-2023: Simplified Knowledge Augmentation for Multilingual Complex Named Entity Recognition,E1,E1,E1,,no
+ACL Anthology,2023.swisstext-1.4,2023,Extracting Sentence Simplification Pairs from French Comparable Corpora Using a Two-Step Filtering Method,INC,INC,INC,OK,yes
+ACL Anthology,2023.tacl-1.76,2023,Learning to Paraphrase Sentences to Different Complexity Levels,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.1,2023,Using ChatGPT as a CAT tool in Easy Language translation,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.10,2023,LSLlama: Fine-Tuned LLaMA for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.11,2023,LC-Score: Reference-less estimation of Text Comprehension Difficulty,INC,E2,E2,,no
+ACL Anthology,2023.tsar-1.12,2023,On Operations in Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.13,2023,An automated tool with human supervision to adapt difficult texts into Plain Language,INC,INC,INC,X-short,no
+ACL Anthology,2023.tsar-1.2,2023,Context-aware Swedish Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.3,2023,"TextSimplifier: A Modular, Extensible, and Context Sensitive Simplification Framework for Improved Natural Language Understanding",INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.4,2023,Cross-lingual Mediation: Readability Effects,E1,E1,E1,,no
+ACL Anthology,2023.tsar-1.5,2023,Simplification by Lexical Deletion,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.6,2023,Comparing Generic and Expert Models for Genre-Specific Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.7,2023,Automatic Text Simplification for People with Cognitive Disabilities: Resource Creation within the ClearText Project,INC,INC,INC,OK,yes
+ACL Anthology,2023.tsar-1.9,2023,Document-level Text Simplification with Coherence Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,2023.unlp-1.15,2023,"RedPenNet for Grammatical Error Correction: Outputs to Tokens, Attentions to Spans",INC,E1,E1,,no
+ACL Anthology,2024.acl-demos.17,2024,IMGTB: A Framework for Machine-Generated Text Detection Benchmarking,E1,E1,E1,,no
+ACL Anthology,2024.acl-long.228,2024,In-context Mixing (ICM): Code-mixed Prompts for Multilingual LLMs,INC,E1,E1,,no
+ACL Anthology,2024.acl-long.234,2024,InfoLossQA: Characterizing and Recovering Information Loss in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.acl-long.342,2024,An Open Multilingual System for Scoring Readability of Wikipedia,E1,E2,E2,,no
+ACL Anthology,2024.acl-long.371,2024,WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models,E1,E1,E1,,no
+ACL Anthology,2024.acl-long.717,2024,HOLMES: Hyper-Relational Knowledge Graphs for Multi-hop Question Answering using LLMs,E1,E1,E1,,no
+ACL Anthology,2024.acl-long.719,2024,Bridging Word-Pair and Token-Level Metaphor Detection with Explainable Domain Mining,E1,E1,E1,,no
+ACL Anthology,2024.acl-long.775,2024,Multimodal ArXiv: A Dataset for Improving Scientific Comprehension of Large Vision-Language Models,E1,E1,E1,,no
+ACL Anthology,2024.acl-short.41,2024,"STREAM: Simplified Topic Retrieval, Exploration, and Analysis Module",E1,E1,E1,,no
+ACL Anthology,2024.acl-tutorials.2,2024,Automatic and Human-AI Interactive Text Generation (with a focus on Text Simplification and Revision),INC,E3,E3,,no
+ACL Anthology,2024.alvr-1.14,2024,Automatic Layout Planning for Visually-Rich Documents with Instruction-Following Models,E1,E1,E1,,no
+ACL Anthology,2024.amta-presentations.19,2024,Impact of Syntactic Complexity on the Processes and Performance of Large Language Models-leveraged Post-editing,E1,E1,E1,,no
+ACL Anthology,2024.bea-1.51,2024,The BEA 2024 Shared Task on the Multilingual Lexical Simplification Pipeline,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.52,2024,TMU-HIT at MLSP 2024: How Well Can GPT-4 Tackle Multilingual Lexical Simplification?,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.53,2024,ANU at MLSP-2024: Prompt-based Lexical Simplification for English and Sinhala,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.54,2024,ISEP_Presidency_University at MLSP 2024 Shared Task: Using GPT-3.5 to Generate Substitutes for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.55,2024,Archaeology at MLSP 2024: Machine Translation for Lexical Complexity Prediction and Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.57,2024,GMU at MLSP 2024: Multilingual Lexical Simplification with Transformer Models,INC,INC,INC,OK,yes
+ACL Anthology,2024.bea-1.58,2024,ITEC at MLSP 2024: Transferring Predictions of Lexical Difficulty from Non-Native Readers,INC,INC,INC,OK,yes
+ACL Anthology,2024.bionlp-1.63,2024,"Roux-lette at “Discharge Me!”: Reducing EHR Chart Burden with a Simple, Scalable, Clinician-Driven AI Approach",E1,E1,E1,,no
+ACL Anthology,2024.bionlp-1.69,2024,BioLay_AK_SS at BioLaySumm: Domain Adaptation by Two-Stage Fine-Tuning of Large Language Models used for Biomedical Lay Summary Generation,E7,E7,E7,,no
+ACL Anthology,2024.bionlp-1.71,2024,HULAT-UC3M at BiolaySumm: Adaptation of BioBART and Longformer models to summarizing biomedical documents,E7,E7,E7,,no
+ACL Anthology,2024.bionlp-1.76,2024,Team YXZ at BioLaySumm: Adapting Large Language Models for Biomedical Lay Summarization,E7,E7,E7,,no
+ACL Anthology,2024.ccl-1.92,2024,Readability-guided Idiom-aware Sentence Simplification (RISS) for Chinese,INC,INC,INC,OK,yes
+ACL Anthology,2024.cl4health-1.10,2024,Study of Medical Text Reading and Comprehension through Eye-Tracking Fixations,E5,E2,E2,,no
+ACL Anthology,2024.cl4health-1.6,2024,Towards AI-supported Health Communication in Plain Language: Evaluating Intralingual Machine Translation of Medical Texts,INC,INC,INC,OK,yes
+ACL Anthology,2024.clib-1.17,2024,Extended Context at the Introduction of Complex Vocabulary in Abridged Literary Texts,E1,INC,INC,OK,yes
+ACL Anthology,2024.clicit-1.132,2024,EurekaRebus - Verbalized Rebus Solving with LLMs: A CALAMITA Challenge,E1,E1,E1,,no
+ACL Anthology,2024.clicit-1.25,2024,Emojilingo: Harnessing AI to Translate Words into Emojis,E1,E1,E1,,no
+ACL Anthology,2024.clicit-1.74,2024,Introducing MultiLS-IT: A Dataset for Lexical Simplification in Italian,INC,INC,INC,OK,yes
+ACL Anthology,2024.clicit-1.91,2024,AI vs. Human: Effectiveness of LLMs in Simplifying Italian Administrative Documents,INC,INC,INC,OK,yes
+ACL Anthology,2024.clinicalnlp-1.29,2024,Semi-automatic Construction of a Word Complexity Lexicon for Japanese Medical Terminology,E2,E2,E2,,no
+ACL Anthology,2024.crac-1.11,2024,Multilingual coreference resolution as text generation,E1,E1,E1,,no
+ACL Anthology,2024.delite-1.3,2024,Can Text Simplification Help to Increase the Acceptance of E-participation?,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.1,2024,Reproduction & Benchmarking of German Text Simplification Systems,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.11,2024,Legal Text Reader Profiling: Evidences from Eye Tracking and Surprisal Based Analysis,E5,E2,E2,,no
+ACL Anthology,2024.determit-1.12,2024,The Simplification of the Language of Public Administration: The Case of Ombudsman Institutions,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.14,2024,LARGEMED: A Resource for Identifying and Generating Paraphrases for French Medical Terms,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.15,2024,Clearer Governmental Communication: Text Simplification with ChatGPT Evaluated by Quantitative and Qualitative Research,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.17,2024,Simpler Becomes Harder: Do LLMs Exhibit a Coherent Behavior on Simplified Corpora?,INC,E1,E1,,no
+ACL Anthology,2024.determit-1.18,2024,Pre-Gamus: Reducing Complexity of Scientific Literature as a Support against Misinformation,E1,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.3,2024,Beyond Sentence-level Text Simplification: Reproducibility Study of Context-Aware Document Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.4,2024,Towards Automatic Finnish Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.6,2024,Plain Language Summarization of Clinical Trials,E7,E7,E7,,no
+ACL Anthology,2024.determit-1.8,2024,An Approach towards Unsupervised Text Simplification on Paragraph-Level for German Texts,INC,INC,INC,OK,yes
+ACL Anthology,2024.determit-1.9,2024,Simplification Strategies in French Spontaneous Speech,INC,E1,E1,,no
+ACL Anthology,2024.dmr-1.11,2024,Lexicalized Meaning Representation (LMR),E1,E1,E1,,no
+ACL Anthology,2024.eacl-demo.2,2024,kNN-BOX: A Unified Framework for Nearest Neighbor Generation,INC,E1,E1,,no
+ACL Anthology,2024.eacl-long.102,2024,Fine-Grained Natural Language Inference Based Faithfulness Evaluation for Diverse Summarisation Tasks,E1,E1,E1,,no
+ACL Anthology,2024.eacl-long.144,2024,TESS: Text-to-Text Self-Conditioned Simplex Diffusion,INC,INC,INC,OK,yes
+ACL Anthology,2024.eacl-short.13,2024,On the Benefits of Fine-Grained Loss Truncation: A Case Study on Factuality in Summarization,E1,E1,E1,,no
+ACL Anthology,2024.eamt-1.2,2024,"Direct Speech Translation Toward High-Quality, Inclusive, and Augmented Systems",E1,E1,E1,,no
+ACL Anthology,2024.eamt-1.39,2024,Evaluation of intralingual machine translation for health communication,E1,INC,INC,OK,yes
+ACL Anthology,2024.emnlp-demo.30,2024,Xinference: Making Large Model Serving Easy,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-demo.44,2024,AutoTrain: No-code training for state-of-the-art models,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.1132,2024,DEFT-UCS: Data Efficient Fine-Tuning for Pre-Trained Language Models via Unsupervised Core-Set Selection for Text-Editing,E1,INC,E1,,no
+ACL Anthology,2024.emnlp-main.147,2024,Seemingly Plausible Distractors in Multi-Hop Reasoning: Are Large Language Models Attentive Readers?,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.153,2024,QUITE: Quantifying Uncertainty in Natural Language Text in Bayesian Reasoning Scenarios,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.340,2024,C-LLM: Learn to Check Chinese Spelling Errors Character by Character,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.357,2024,Evaluating LLMs for Targeted Concept Simplification for Domain-Specific Texts,INC,INC,INC,OK,yes
+ACL Anthology,2024.emnlp-main.519,2024,APPLS: Evaluating Evaluation Metrics for Plain Language Summarization,E7,E7,E7,,no
+ACL Anthology,2024.emnlp-main.555,2024,SCOI: Syntax-augmented Coverage-based In-context Example Selection for Machine Translation,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.768,2024,Curriculum Consistency Learning for Conditional Sentence Generation,E1,E1,E1,,no
+ACL Anthology,2024.emnlp-main.849,2024,Optimizing Chinese Lexical Simplification Across Word Types: A Hybrid Approach,INC,INC,INC,OK,yes
+ACL Anthology,2024.emnlp-main.933,2024,Investigating Large Language Models for Complex Word Identification in Multilingual and Multidomain Setups,E2,E2,E2,,no
+ACL Anthology,2024.emnlp-main.999,2024,Label Confidence Weighted Learning for Target-level Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.fever-1.32,2024,Fact or Fiction? Improving Fact Verification with Knowledge Graphs through Simplified Subgraph Retrievals,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.127,2024,Context-Aware Tracking and Dynamic Introduction for Incomplete Utterance Rewriting in Extended Multi-Turn Dialogues,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.271,2024,Automated Detection and Analysis of Data Practices Using A Real-World Corpus,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.279,2024,Two-Pronged Human Evaluation of ChatGPT Self-Correction in Radiology Report Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-acl.392,2024,Text Simplification via Adaptive Teaching,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-acl.506,2024,Simplifying Translations for Children: Iterative Simplification Considering Age of Acquisition with LLMs,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-acl.556,2024,EX-FEVER: A Dataset for Multi-hop Explainable Fact Verification,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.599,2024,PARADISE: Evaluating Implicit Planning Skills of Language Models with Procedural Warnings and Tips Dataset,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.712,2024,BATS: BenchmArking Text Simplicity 🦇,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-acl.836,2024,Mitigating Data Scarcity in Semantic Parsing across Languages with the Multilingual Semantic Layer and its Dataset,E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.895,2024,"Enhancing Sentence Simplification in Portuguese: Leveraging Paraphrases, Context, and Linguistic Features",INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-acl.942,2024,"No perspective, no perception!! Perspective-aware Healthcare Answer Summarization",E1,E1,E1,,no
+ACL Anthology,2024.findings-acl.952,2024,DIMSIM: Distilled Multilingual Critics for Indic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-emnlp.419,2024,Edit-Constrained Decoding for Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-emnlp.530,2024,ExpertEase: A Multi-Agent Framework for Grade-Specific Document Simplification with Large Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-emnlp.653,2024,Make Compound Sentences Simple to Analyze: Learning to Split Sentences for Aspect-based Sentiment Analysis,E1,INC,INC,OK,yes
+ACL Anthology,2024.findings-emnlp.67,2024,Breaking the Boundaries: A Unified Framework for Chinese Named Entity Recognition Across Text and Speech,E1,E1,E1,,no
+ACL Anthology,2024.findings-emnlp.733,2024,Textual Dataset Distillation via Language Model Embedding,E1,E1,E1,,no
+ACL Anthology,2024.findings-emnlp.877,2024,ARTS: Assessing Readability & Text Simplicity,INC,INC,INC,OK,yes
+ACL Anthology,2024.findings-emnlp.89,2024,Dealing with Controversy: An Emotion and Coping Strategy Corpus Based on Role Playing,E1,E1,E1,,no
+ACL Anthology,2024.findings-naacl.211,2024,Simulating Opinion Dynamics with Networks of LLM-based Agents,E1,E1,E1,,no
+ACL Anthology,2024.findings-naacl.5,2024,DIVKNOWQA: Assessing the Reasoning Ability of LLMs via Open-Domain Question Answering over Knowledge Base and Text,E1,E1,E1,,no
+ACL Anthology,2024.humeval-1.24,2024,ReproHum #0892-01: The painful route to consistent results: A reproduction study of human evaluation in NLG,INC,E1,E1,,no
+ACL Anthology,2024.humeval-1.7,2024,Towards Holistic Human Evaluation of Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.icon-1.23,2024,Exploring Kolmogorov Arnold Networks for Interpretable Mental Health Detection and Classification from Social Media Text,E1,E1,E1,,no
+ACL Anthology,2024.kallm-1.10,2024,STAGE: Simplified Text-Attributed Graph Embeddings using Pre-trained LLMs,INC,E1,E1,,no
+ACL Anthology,2024.konvens-main.4,2024,Exploring Automatic Text Simplification for Lithuanian,INC,INC,INC,OK,yes
+ACL Anthology,2024.law-1.18,2024,Dependency Annotation of Ottoman Turkish with Multilingual BERT,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.102,2024,An LLM-Enhanced Adversarial Editing System for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1132,2024,PPORTAL_ner: An Annotated Corpus of Portuguese Literary Entities,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.1171,2024,QA-based Event Start-Points Ordering for Clinical Temporal Relation Annotation,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.118,2024,An Unsupervised Framework for Adaptive Context-aware Simplified-Traditional Chinese Character Conversion,INC,E1,E1,,no
+ACL Anthology,2024.lrec-main.1200,2024,REFeREE: A REference-FREE Model-Based Metric for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1216,2024,"Replace, Paraphrase or Fine-tune? Evaluating Automatic Simplification for Medical Texts in Spanish",INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1241,2024,Russian Learner Corpus: Towards Error-Cause Annotation for L2 Russian,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.1279,2024,SENTA: Sentence Simplification System for Slovene,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1289,2024,SignBLEU: Automatic Evaluation of Multi-channel Sign Language Translation,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.1348,2024,TacoERE: Cluster-aware Compression for Event Relation Extraction,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.1398,2024,The SAMER Arabic Text Simplification Corpus,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1455,2024,Transfer Fine-tuning for Quality Estimation of Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.1543,2024,XATU: A Fine-grained Instruction-based Benchmark for Explainable Text Updates,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.1547,2024,ZeLa: Advancing Zero-Shot Multilingual Semantic Parsing with Large Language Models and Chain-of-Thought Strategies,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.170,2024,Automatic Decomposition of Text Editing Examples into Primitive Edit Operations: Toward Analytic Evaluation of Editing Systems,INC,E1,INC,OK,yes
+ACL Anthology,2024.lrec-main.176,2024,"Automatic Speech Interruption Detection: Analysis, Corpus, and System",E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.199,2024,Benchmarking the Simplification of Dutch Municipal Text,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.323,2024,Complex Word Identification: A Comparative Study between ChatGPT and a Dedicated Model for This Task,E2,E2,E2,,no
+ACL Anthology,2024.lrec-main.343,2024,Continual Reinforcement Learning for Controlled Text Generation,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.349,2024,Controllable Sentence Simplification in Swedish Using Control Prefixes and Mined Paraphrases,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.375,2024,CSSWiki: A Chinese Sentence Simplification Dataset with Linguistic and Content Operations,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.41,2024,A Document-Level Text Simplification Dataset for Japanese,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.495,2024,Efficient AMR Parsing with CLAP: Compact Linearization with an Adaptable Parser,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.500,2024,EMAD: A Bridge Tagset for Unifying Arabic POS Annotations,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.57,2024,A Japanese News Simplification Corpus with Faithfulness,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.815,2024,Is It Possible to Modify Text to a Target Readability Level? An Initial Investigation Using Zero-Shot Large Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.920,2024,Linear Cross-document Event Coreference Resolution with X-AMR,E1,E1,E1,,no
+ACL Anthology,2024.lrec-main.969,2024,MCTS: A Multi-Reference Chinese Text Simplification Dataset,INC,INC,INC,OK,yes
+ACL Anthology,2024.lrec-main.981,2024,Meta-Evaluation of Sentence Simplification Metrics,INC,INC,INC,OK,yes
+ACL Anthology,2024.ltedi-1.5,2024,Towards Content Accessibility Through Lexical Simplification for Maltese as a Low-Resource Language,INC,INC,INC,OK,yes
+ACL Anthology,2024.ltedi-1.7,2024,German Text Simplification: Finetuning Large Language Models with Semi-Synthetic Data,INC,INC,INC,OK,yes
+ACL Anthology,2024.ltedi-1.9,2024,"DE-Lite - a New Corpus of Easy German: Compilation, Exploration, Analysis",INC,INC,INC,OK,yes
+ACL Anthology,2024.ml4al-1.16,2024,“Gotta catch ‘em all!”: Retrieving people in Ancient Greek texts combining transformer models and domain knowledge,E1,E1,E1,,no
+ACL Anthology,2024.naacl-long.196,2024,Complex Claim Verification with Evidence Retrieved in the Wild,E1,E1,E1,,no
+ACL Anthology,2024.naacl-long.211,2024,MapGuide: A Simple yet Effective Method to Reconstruct Continuous Language from Brain Activities,E1,E1,E1,,no
+ACL Anthology,2024.naacl-long.303,2024,Fine-grained Gender Control in Machine Translation with Large Language Models,E1,E1,E1,,no
+ACL Anthology,2024.naacl-long.321,2024,Contextual Label Projection for Cross-Lingual Structured Prediction,E1,E1,E1,,no
+ACL Anthology,2024.naacl-long.56,2024,mEdIT: Multilingual Text Editing via Instruction Tuning,INC,INC,INC,OK,yes
+ACL Anthology,2024.naacl-srw.23,2024,Evaluation Dataset for Japanese Medical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.nllp-1.19,2024,Multi-Property Multi-Label Documents Metadata Recommendation based on Encoder Embeddings,E1,E1,E1,,no
+ACL Anthology,2024.nlp4call-1.13,2024,Automatic Text Simplification: A Comparative Study in Italian for Children with Language Disorders,INC,INC,INC,OK,yes
+ACL Anthology,2024.paclic-1.115,2024,RydeeNLP: Optimizing Japanese Learning with Lexical Simplification and Adaptive Translation,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.1,2024,Evaluating Document Simplification: On the Importance of Separately Assessing Simplicity and Meaning Preservation,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.2,2024,Malmon: A Crowd-Sourcing Platform for Simple Language,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.3,2024,Automatic Generation and Evaluation of Reading Comprehension Test Items with Large Language Models,E1,E1,E1,,no
+ACL Anthology,2024.readi-1.4,2024,An Extensible Massively Multilingual Lexical Simplification Pipeline Dataset using the MultiLS Framework,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.5,2024,SIERA: An Evaluation Metric for Text Simplification using the Ranking Model and Data Augmentation by Edit Operations,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.6,2024,Transfer Learning for Russian Legal Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.readi-1.8,2024,LanguageTool as a CAT tool for Easy-to-Read in Spanish,INC,INC,INC,OK,yes
+ACL Anthology,2024.semeval-1.162,2024,INGEOTEC at SemEval-2024 Task 10: Bag of Words Classifiers,E1,E1,E1,,no
+ACL Anthology,2024.sigdial-1.3,2024,Elaborative Simplification for German-Language Texts,INC,INC,INC,OK,yes
+ACL Anthology,2024.sighan-1.11,2024,YNU-HPCC at SIGHAN-2024 dimABSA Task: Using PLMs with a Joint Learning Strategy for Dimensional Intensity Prediction,E1,E1,E1,,no
+ACL Anthology,2024.sighan-1.14,2024,JN-NLP at SIGHAN-2024 dimABSA Task: Extraction of Sentiment Intensity Quadruples Based on Paraphrase Generation,E1,E1,E1,,no
+ACL Anthology,2024.sigul-1.41,2024,TELP – Text Extraction with Linguistic Patterns,E1,E1,E1,,no
+ACL Anthology,2024.tacl-1.24,2024,Do Text Simplification Systems Preserve Meaning? A Human Evaluation via Reading Comprehension,INC,INC,INC,OK,yes
+ACL Anthology,2024.textgraphs-1.8,2024,Semantic Graphs for Syntactic Simplification: A Revisit from the Age of LLM,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.1,2024,MultiLS: An End-to-End Lexical Simplification Framework,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.10,2024,SciGisPy: a Novel Metric for Biomedical Text Simplification via Gist Inference Score,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.11,2024,EASSE-DE & EASSE-multi: Easier Automatic Sentence Simplification Evaluation for German & Multiple Languages,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.12,2024,Evaluating the Simplification of Brazilian Legal Rulings in LLMs Using Readability Scores as a Target,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.2,2024,OtoBERT: Identifying Suffixed Verbal Forms in Modern Hebrew Literature,E1,E1,E1,,no
+ACL Anthology,2024.tsar-1.3,2024,CompLex-ZH: A New Dataset for Lexical Complexity Prediction in Mandarin and Cantonese,E2,E2,E2,,no
+ACL Anthology,2024.tsar-1.5,2024,Cochrane-auto: An Aligned Dataset for the Simplification of Biomedical Abstracts,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.6,2024,Considering Human Interaction and Variability in Automatic Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.7,2024,Society of Medical Simplifiers,INC,INC,INC,OK,yes
+ACL Anthology,2024.tsar-1.9,2024,"Lexical Complexity Prediction and Lexical Simplification for Catalan and Spanish: Resource Creation, Quality Assessment, and Ethical Considerations",E4,INC,INC,OK,yes
+ACL Anthology,2024.unlp-1.12,2024,Spivavtor: An Instruction Tuned Ukrainian Text Editing Model,INC,INC,INC,OK,yes
+ACL Anthology,2024.wnu-1.1,2024,Narration as Functions: from Events to Narratives,E1,E1,E1,,no
+ACL Anthology,2025.acl-demo.63,2025,ATGen: A Framework for Active Text Generation,E1,E1,E1,,no
+ACL Anthology,2025.acl-industry.103,2025,MIRA: Empowering One-Touch AI Services on Smartphones with MLLM-based Instruction Recommendation,E1,E1,E1,,no
+ACL Anthology,2025.acl-industry.21,2025,Graph-Linguistic Fusion: Using Language Models for Wikidata Vandalism Detection,E1,E1,E1,,no
+ACL Anthology,2025.acl-long.1003,2025,Infogen: Generating Complex Statistical Infographics from Documents,E1,E1,E1,,no
+ACL Anthology,2025.acl-long.1193,2025,Evaluating LLMs for Portuguese Sentence Simplification with Linguistic Insights,INC,INC,INC,OK,yes
+ACL Anthology,2025.acl-long.1341,2025,LLM\timesMapReduce: Simplified Long-Sequence Processing using Large Language Models,INC,E1,E1,,no
+ACL Anthology,2025.acl-long.1370,2025,Document-Level Text Generation with Minimum Bayes Risk Decoding using Optimal Transport,INC,E1,E1,,no
+ACL Anthology,2025.acl-long.210,2025,Segment-Level Diffusion: A Framework for Controllable Long-Form Generation with Diffusion Language Models,E1,E1,E1,,no
+ACL Anthology,2025.acl-long.684,2025,Multi-task Adversarial Attacks against Black-box Model with Few-shot Queries,E1,E1,E1,,no
+ACL Anthology,2025.acl-long.797,2025,"MockConf: A Student Interpretation Dataset: Analysis, Word- and Span-level Alignment and Baselines",E1,E1,E1,,no
+ACL Anthology,2025.acl-long.930,2025,Enhancing Lexicon-Based Text Embeddings with Large Language Models,E1,E1,E1,,no
+ACL Anthology,2025.acl-short.88,2025,CHEER-Ekman: Fine-grained Embodied Emotion Classification,E1,E1,E1,,no
+ACL Anthology,2025.acl-srw.87,2025,A Framework for Fine-Grained Complexity Control in Health Answer Generation,E1,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.1,2025,Leveraging Large Language Models for Joint Linguistic and Technical Accessibility Improvement: A Case Study on University Webpages,E1,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.10,2025,Democracy Made Easy: Simplifying Complex Topics to Enable Democratic Participation,INC,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.4,2025,Simplifying Lithuanian text into Easy-to-Read language using large language models,INC,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.5,2025,ChatGPT and Mistral as a tool for intralingual translation into Easy French,INC,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.6,2025,Simplifying healthcare communication: Evaluating AI-driven plain language editing of informed consent forms,INC,INC,INC,OK,yes
+ACL Anthology,2025.aielpl-1.9,2025,Quantifying word complexity for Leichte Sprache: A computational metric and its psycholinguistic validation,E2,E2,E2,,no
+ACL Anthology,2025.aimecon-main.1,2025,Input Optimization for Automated Scoring in Reading Assessment,E1,E1,E1,,no
+ACL Anthology,2025.americasnlp-1.13,2025,Leveraging Dictionaries and Grammar Rules for the Creation of Educational Materials for Indigenous Languages,E1,E1,E1,,no
+ACL Anthology,2025.americasnlp-1.14,2025,Harnessing NLP for Indigenous Language Education: Fine-Tuning Large Language Models for Sentence Transformation,E1,E1,E1,,no
+ACL Anthology,2025.arabicnlp-main.30,2025,Modeling North African Dialects from Standard Languages,E1,E1,E1,,no
+ACL Anthology,2025.argmining-1.28,2025,CUET_SR34 at CQs-Gen 2025: Critical Question Generation via Few-Shot LLMs – Integrating NER and Argument Schemes,INC,E1,E1,,no
+ACL Anthology,2025.babylm-main.1,2025,Rethinking the Role of Text Complexity in Language Model Pretraining,E2,E1,E1,,no
+ACL Anthology,2025.babylm-main.19,2025,Beyond Repetition: Text Simplification and Curriculum Learning for Data-Constrained Pretraining,INC,INC,INC,OK,yes
+ACL Anthology,2025.bea-1.25,2025,The Need for Truly Graded Lexical Complexity Prediction,E2,E2,E2,,no
+ACL Anthology,2025.bea-1.36,2025,Unsupervised Sentence Readability Estimation Based on Parallel Corpora for Text Simplification,E2,E2,E2,,no
+ACL Anthology,2025.bea-1.39,2025,Explaining Holistic Essay Scores in Comparative Judgment Assessments by Predicting Scores on Rubrics,E1,E1,E1,,no
+ACL Anthology,2025.bea-1.43,2025,Estimation of Text Difficulty in the Context of Language Learning,INC,E2,E2,,no
+ACL Anthology,2025.bea-1.58,2025,Beyond Linear Digital Reading: An LLM-Powered Concept Mapping Approach for Reducing Cognitive Load,E1,E1,E1,,no
+ACL Anthology,2025.bionlp-1.28,2025,Overcoming Data Scarcity in Named Entity Recognition: Synthetic Data Generation with Large Language Models,E1,E1,E1,,no
+ACL Anthology,2025.cl-4.1,2025,Rethinking Data Use in Large Language Models,E1,E1,E1,,no
+ACL Anthology,2025.cl4health-1.10,2025,MeDiSumQA: Patient-Oriented Question-Answer Generation from Discharge Letters,E1,E1,E1,,no
+ACL Anthology,2025.cl4health-1.22,2025,Towards Understanding LLM-Generated Biomedical Lay Summaries,E7,E7,E7,,no
+ACL Anthology,2025.clicit-1.82,2025,Generating and Evaluating Multi-Level Text Simplification: A Case Study on Italian,INC,INC,INC,OK,yes
+ACL Anthology,2025.clpsych-1.17,2025,A baseline for self-state identification and classification in mental health data: CLPsych 2025 Task,E1,E1,E1,,no
+ACL Anthology,2025.clrel-1.8,2025,Leveraging AI to Bridge Classical Arabic and Modern Standard Arabic for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.cmcl-1.22,2025,Modeling Chinese L2 Writing Development: The LLM-Surprisal Perspective,E1,E1,E1,,no
+ACL Anthology,2025.coling-main.33,2025,Two-stage Incomplete Utterance Rewriting on Editing Operation,E1,E1,E1,,no
+ACL Anthology,2025.coling-main.364,2025,Post-Hoc Watermarking for Robust Detection in Text Generated by Large Language Models,INC,E1,E1,,no
+ACL Anthology,2025.coling-main.405,2025,Evaluating Readability Metrics for German Medical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.coling-main.452,2025,Analysing Zero-Shot Readability-Controlled Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.coling-main.60,2025,Collaborative Document Simplification Using Multi-Agent Systems,INC,INC,INC,OK,yes
+ACL Anthology,2025.coling-main.692,2025,In-Context Reinforcement Learning with Retrieval-Augmented Generation for Text-to-SQL,E1,E1,E1,,no
+ACL Anthology,2025.crac-1.10,2025,GLaRef@CRAC2025: Should we transform coreference resolution into a text generation task?,E1,E1,E1,,no
+ACL Anthology,2025.crac-1.2,2025,Coreference in simplified German: Linguistic features and challenges of automatic annotation,INC,INC,INC,OK,yes
+ACL Anthology,2025.crac-1.9,2025,Findings of the Fourth Shared Task on Multilingual Coreference Resolution: Can LLMs Dethrone Traditional Approaches?,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-demos.4,2025,LingConv: An Interactive Toolkit for Controlled Paraphrase Generation with Linguistic Attribute Control,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-demos.48,2025,"OpenRLHF: A Ray-based Easy-to-use, Scalable and High-performance RLHF Framework",E1,E1,E1,,no
+ACL Anthology,2025.emnlp-demos.50,2025,"TokenSmith: Streamlining Data Editing, Search, and Inspection for Large-Scale Language Model Training and Interpretability",E1,E1,E1,,no
+ACL Anthology,2025.emnlp-demos.64,2025,PledgeTracker: A System for Monitoring the Fulfilment of Pledges,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1258,2025,Improving Zero-shot Sentence Decontextualisation with Content Selection and Planning,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1349,2025,ConvSearch-R1: Enhancing Query Reformulation for Conversational Search with Reasoning via Reinforcement Learning,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1400,2025,"BOUQuET : dataset, Benchmark and Open initiative for Universal Quality Evaluation in Translation",E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1405,2025,Attacking Misinformation Detection Using Adversarial Examples Generated by Language Models,INC,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1504,2025,Multilingual Pretraining for Pixel Language Models,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1603,2025,RALS: Resources and Baselines for Romanian Automatic Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.emnlp-main.1622,2025,Text2Vis: A Challenging and Diverse Benchmark for Generating Multimodal Visualizations from Text,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.1663,2025,Controlled Generation for Private Synthetic Text,E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.363,2025,"TableEval: A Real-World Benchmark for Complex, Multilingual, and Multi-Structured Table Question Answering",E1,E1,E1,,no
+ACL Anthology,2025.emnlp-main.5,2025,JUDGEBERT: Assessing Legal Meaning Preservation Between Sentences,INC,INC,INC,OK,yes
+ACL Anthology,2025.emnlp-main.596,2025,Facilitating Cognitive Accessibility with LLMs: A Multi-Task Approach to Easy-to-Read Text Generation,INC,INC,INC,OK,yes
+ACL Anthology,2025.emnlp-main.697,2025,Section-Level Simplification of Biomedical Abstracts,INC,INC,INC,OK,yes
+ACL Anthology,2025.emnlp-main.783,2025,Automated Knowledge Graph Construction using Large Language Models and Sentence Complexity Modelling,INC,E1,E1,,no
+ACL Anthology,2025.findings-acl.1258,2025,Retrieval Models Aren’t Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models,E1,E1,E1,,no
+ACL Anthology,2025.findings-acl.481,2025,MultiMSD: A Corpus for Multilingual Medical Text Simplification from Online Medical References,INC,INC,INC,OK,yes
+ACL Anthology,2025.findings-acl.59,2025,Machine Translation Models are Zero-Shot Detectors of Translation Direction,E1,E1,E1,,no
+ACL Anthology,2025.findings-acl.6,2025,Exploring In-Image Machine Translation with Real-World Background,E1,E1,E1,,no
+ACL Anthology,2025.findings-acl.661,2025,ConFit v2: Improving Resume-Job Matching using Hypothetical Resume Embedding and Runner-Up Hard-Negative Mining,E1,E1,E1,,no
+ACL Anthology,2025.findings-acl.907,2025,JEBS: A Fine-grained Biomedical Lexical Simplification Task,INC,INC,INC,OK,yes
+ACL Anthology,2025.findings-acl.950,2025,"Right Answer, Wrong Score: Uncovering the Inconsistencies of LLM Evaluation in Multiple-Choice Question Answering",E1,E1,E1,,no
+ACL Anthology,2025.findings-emnlp.582,2025,KaeDe: Progressive Generation of Logical Forms via Knowledge-Aware Question Decomposition for Improved KBQA,E1,E1,E1,,no
+ACL Anthology,2025.findings-emnlp.673,2025,What if Othello-Playing Language Models Could See?,E1,E1,E1,,no
+ACL Anthology,2025.findings-emnlp.680,2025,Text Anomaly Detection with Simplified Isolation Kernel,E1,E1,E1,,no
+ACL Anthology,2025.findings-emnlp.828,2025,Exploring Paraphrasing Strategies for CEFR A1-Level Constraints in LLMs,INC,INC,INC,OK,yes
+ACL Anthology,2025.findings-emnlp.906,2025,M-Ped: Multi-Prompt Ensemble Decoding for Large Language Models,INC,E1,E1,,no
+ACL Anthology,2025.findings-ijcnlp.57,2025,TathyaNyaya and FactLegalLlama: Advancing Factual Judgment Prediction and Explanation in the Indian Legal Context,INC,E1,E1,,no
+ACL Anthology,2025.findings-ijcnlp.64,2025,Iterative Critique-Driven Simplification: Targeted Enhancement of Complex Definitions with Small Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2025.gaze4nlp-1.5,2025,"A French Eye-Tracking Corpus of Original and Simplified Medical, Clinical, and General Texts - FETA",E5,E5,E5,,no
+ACL Anthology,2025.gaze4nlp-1.7,2025,"Where Patients Slow Down: Surprisal, Uncertainty, and Simplification in French Clinical Reading",INC,E5,E5,,no
+ACL Anthology,2025.gaze4nlp-1.9,2025,Predicting Total Reading Time Using Romanian Eye-Tracking Data,E2,E1,E1,,no
+ACL Anthology,2025.gem-1.70,2025,(Dis)improved?! How Simplified Language Affects Large Language Model Performance across Languages,INC,E1,E1,,no
+ACL Anthology,2025.genaidetect-1.2,2025,Human vs. AI: A Novel Benchmark and a Comparative Study on the Detection of Generated Images and the Impact of Prompts,E1,E1,E1,,no
+ACL Anthology,2025.genaik-1.8,2025,Performance and Limitations of Fine-Tuned LLMs in SPARQL Query Generation,E1,E1,E1,,no
+ACL Anthology,2025.hcinlp-1.22,2025,Toward Human-Centered Readability Evaluation,INC,E2,E2,,no
+ACL Anthology,2025.ijcnlp-long.121,2025,Q2E: Query-to-Event Decomposition for Zero-Shot Multilingual Text-to-Video Retrieval,E1,E1,E1,,no
+ACL Anthology,2025.inlg-main.15,2025,Towards Trustworthy Lexical Simplification: Exploring Safety and Efficiency with Small LLMs,INC,INC,INC,OK,yes
+ACL Anthology,2025.inlg-main.24,2025,German4All – A Dataset and Model for Readability-Controlled Paraphrasing in German,INC,INC,INC,OK,yes
+ACL Anthology,2025.iwpt-1.2,2025,Step-by-step Instructions and a Simple Tabular Output Format Improve the Dependency Parsing Accuracy of LLMs,E1,E1,E1,,no
+ACL Anthology,2025.jeptalnrecital-coria.20,2025,Simplification de Textes Scientifiques (et Rien de Plus). Rapport sur l’Action CLEF 2025 SimpleText,INC,INC,INC,X-lang,no
+ACL Anthology,2025.jeptalnrecital-recital.1,2025,Amélioration de la lisibilité de textes via l’utilisation de LLM,E1,INC,INC,X-lang,no
+ACL Anthology,2025.jeptalnrecital-taln.27,2025,L’Impact de la complexité textuelle sur le comportement de lecture : une analyse oculométrique et de la surprise des textes français,E5,E5,E5,,no
+ACL Anthology,2025.konvens-2.11,2025,Developing A German Document-Level Parallel Dataset For Automatic Text Simplification To Generate Easy Language,INC,INC,INC,OK,yes
+ACL Anthology,2025.magmar-1.2,2025,CollEX – A Multimodal Agentic RAG System Enabling Interactive Exploration of Scientific Collections,E1,E1,E1,,no
+ACL Anthology,2025.mrl-main.40,2025,"Scaling, Simplification, and Adaptation: Lessons from Pretraining on Machine-Translated Text",INC,E1,E1,,no
+ACL Anthology,2025.mtsummit-1.24,2025,The Devil is in the Details: Assessing the Effects of Machine-Translation on LLM Performance in Domain-Specific Texts,E1,E1,E1,,no
+ACL Anthology,2025.mtsummit-1.47,2025,Using Translation Techniques to Characterize MT Outputs,E1,E1,E1,,no
+ACL Anthology,2025.naacl-demo.24,2025,Unlocking Korean Verbs: A User-Friendly Exploration into the Verb Lexicon,E1,E1,E1,,no
+ACL Anthology,2025.naacl-demo.40,2025,EventFull: Complete and Consistent Event Relation Annotation,E1,E1,E1,,no
+ACL Anthology,2025.naacl-long.178,2025,Beyond Benchmarks: Building a Richer Cross-Document Event Coreference Dataset with Decontextualization,E1,E1,E1,,no
+ACL Anthology,2025.naacl-long.21,2025,Aligning Sentence Simplification with ESL Learner’s Proficiency for Language Acquisition,INC,INC,INC,OK,yes
+ACL Anthology,2025.naacl-long.311,2025,VTechAGP: An Academic-to-General-Audience Text Paraphrase Dataset and Benchmark Models,INC,INC,INC,OK,yes
+ACL Anthology,2025.naacl-long.327,2025,Adapting Sentence-level Automatic Metrics for Document-level Simplification Evaluation,INC,INC,INC,OK,yes
+ACL Anthology,2025.naacl-long.542,2025,Automatic Input Rewriting Improves Translation with Large Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2025.nllp-1.6,2025,Machine Unlearning of Personally Identifiable Information in Large Language Models,E1,E1,E1,,no
+ACL Anthology,2025.nodalida-1.41,2025,Can summarization approximate simplification? A gold standard comparison,INC,INC,INC,OK,yes
+ACL Anthology,2025.quasy-1.7,2025,Syntactic Complexity in L2 Reading: A Comparison of Adapted and Original Czech Texts,INC,INC,INC,OK,yes
+ACL Anthology,2025.r2lm-1.7,2025,Does Anaphora Resolution Improve LLM Fine-Tuning for Summarisation?,E1,E1,E1,,no
+ACL Anthology,2025.ranlp-1.129,2025,The Erosion of LLM Signatures: Can We Still Distinguish Human and LLM-Generated Scientific Ideas after Iterative Paraphrasing?,E1,E1,E1,,no
+ACL Anthology,2025.ranlp-1.151,2025,Using LLMs for Multilingual Clinical Entity Linking to ICD-10,E1,E1,E1,,no
+ACL Anthology,2025.ranlp-1.16,2025,Improving Estonian Text Simplification through Pretrained Language Models and Custom Datasets,INC,INC,INC,OK,yes
+ACL Anthology,2025.ranlp-1.17,2025,Mitigating Bias in Text Classification via Prompt-Based Text Transformation,E1,E1,E1,,no
+ACL Anthology,2025.ranlp-1.18,2025,Towards CEFR-targeted Text Simplification for Question Adaptation,INC,INC,INC,OK,yes
+ACL Anthology,2025.ranlp-1.24,2025,“Simple-Tool”: A Tool for the Automatic Transformation of Spanish Texts into Easy-to-Read,INC,INC,INC,OK,yes
+ACL Anthology,2025.ranlp-1.28,2025,APIO: Automatic Prompt Induction and Optimization for Grammatical Error Correction and Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.ranlp-1.64,2025,GPT-Based Lexical Simplification for Multi-Word Expressions Using Prompt Engineering,INC,INC,INC,OK,yes
+ACL Anthology,2025.ranlp-stud.7,2025,A Proposal for Evaluating the Linguistic Quality of Synthetic Spanish Corpora,E1,E1,E1,,no
+ACL Anthology,2025.regnlp-1.4,2025,Unifying Large Language Models and Knowledge Graphs for efficient Regulatory Information Retrieval and Answer Generation,E1,E1,E1,,no
+ACL Anthology,2025.resourceful-1.19,2025,A Simple Audio and Text Collection-Annotation Tool Targeted to Brazilian Indigenous Language Native Speakers,E1,E1,E1,,no
+ACL Anthology,2025.sciprodllm-1.1,2025,Bridging Health Literacy Gaps in Indian Languages: Multilingual LLMs for Clinical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.sigdial-1.25,2025,Improving LLMs’ Learning of Coreference Resolution,E1,E1,E1,,no
+ACL Anthology,2025.starsem-1.23,2025,Enhancing Readability-Controlled Text Modification with Readability Assessment and Target Span Prediction,E2,INC,INC,OK,yes
+ACL Anthology,2025.starsem-1.4,2025,From Complex Word Identification to Substitution: Instruction-Tuned Language Models for Lexical Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tacl-1.14,2025,How “Real” is Your Real-Time Simultaneous Speech-to-Text Translation System?,E1,E1,E1,,no
+ACL Anthology,2025.tsar-1.1,2025,Template-Based Text-to-Image Alignment for Language Accessibility A Study on Visualizing Text Simplifications,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.10,2025,GRIPF at TSAR 2025 Shared Task Towards controlled CEFR level simplification with the help of inter-model interactions,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.11,2025,ITU NLP at TSAR 2025 Shared Task A Three-Stage Prompting Approach for CEFR-Oriented Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.12,2025,STARLING at TSAR 2025 Shared Task Leveraging Alternative Generations for Readability Level Adjustment in Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.14,2025,EasyJon at TSAR 2025 Shared Task Evaluation of Automated Text Simplification with LLM-as-a-Judge,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.15,2025,HULAT-UC3M at TSAR 2025 Shared Task A Prompt-Based Approach using Lightweight Language Models for Readability-Controlled Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.16,2025,UoL-UPF at TSAR 2025 Shared Task A Generate-and-Select Approach for Readability-Controlled Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.17,2025,Uniandes at TSAR 2025 Shared Task Multi-Agent CEFR Text Simplification with Automated Quality Assessment and Iterative Refinement,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.18,2025,EhiMeNLP at TSAR 2025 Shared Task Candidate Generation via Iterative Simplification and Reranking by Readability and Semantic Similarity,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.19,2025,OUNLP at TSAR 2025 Shared Task Multi-Round Text Simplifier via Code Generation,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.2,2025,Document-level Simplification and Illustration Generation Multimodal Coherence,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.20,2025,"HIT-YOU at TSAR 2025 Shared Task Leveraging Similarity-Based Few-Shot Prompting, Round-Trip Translation, and Self-Refinement for Readability-Controlled Text Simplification",INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.21,2025,SQUREL at TSAR 2025 Shared Task CEFR-Controlled Text Simplification with Prompting and Reinforcement Fine-Tuning,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.22,2025,Archaeology at TSAR 2025 Shared Task Teaching Small Models to do CEFR Simplifications,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.23,2025,HOPE at TSAR 2025 Shared Task Balancing Control and Complexity in Readability-Controlled Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.24,2025,Know-AI at TSAR 2025 Shared Task Difficulty-aware Text Simplification System,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.3,2025,Medical Text Simplification From Jargon Detection to Jargon-Aware Prompting,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.6,2025,A Multi-Agent Framework with Diagnostic Feedback for Iterative Plain Language Summary Generation from Cochrane Medical Abstracts,E7,E7,E7,,no
+ACL Anthology,2025.tsar-1.7,2025,Efficient On-Device Text Simplification for Firefox with Synthetic Data Fine-Tuning,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.8,2025,Findings of the TSAR 2025 Shared Task on Readability-Controlled Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.tsar-1.9,2025,OneNRC@TSAR2025 Shared Task Small Models for Readability Controlled Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2025.wraicogs-1.3,2025,Reading Between the Lines: A dataset and a study on why some texts are tougher than others,INC,E2,E2,,no
+ACL Anthology,2026.aacl-long.150,2026,Edit Policy-Aligned Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.aacl-short.14,2026,A Multilingual Evaluation of LLM-Based High-School Mathematics Assistance Across Indian Languages,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.1003,2026,Can Large Language Models Infer Causal Relationships from Real-World Text?,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.1086,2026,Right at My Level: A Unified Multilingual Framework for Proficiency-Aware Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.acl-long.1300,2026,VLN-MME: Diagnosing MLLMs as Language-guided Visual Navigation Agents,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.1472,2026,Stress Testing Factual Consistency Metrics for Long-Document Summarization,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.1901,2026,GenPT: Beyond Self-Report for Reliable LLM Psychometrics via Generative Projective Testing,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.271,2026,EXCEEDS: Extracting Complex Events via Nugget-based Grid Modeling in Scientific Domain,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.458,2026,PLAWBENCH: A Rubric-Based Benchmark for Evaluating LLMs in Real-World Legal Practice,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.515,2026,PIAST: Rapid Prompting with In-context Augmentation for Scarce Training data,INC,E1,E1,,no
+ACL Anthology,2026.acl-long.659,2026,Stable Signer: Hierarchical Sign Language Generative Model,E1,E1,E1,,no
+ACL Anthology,2026.acl-long.895,2026,Language Acquisition Device in Large Language Models,E1,E1,E1,,no
+ACL Anthology,2026.acl-srw.60,2026,LAMP-MedQA: A Lightweight Multi-Agent System for Patient-Oriented Medical Question Answering,E1,E1,E1,,no
+ACL Anthology,2026.africanlp-main.26,2026,Where Are We at with Automatic Speech Recognition for the Bambara Language?,E1,E1,E1,,no
+ACL Anthology,2026.akbc-1.28,2026,"Summary of the AKBC 2026 Shared Task: Language Models for Knowledge Base Construction (LM-KBC, 5th Edition)",E1,E1,E1,,no
+ACL Anthology,2026.arabicnlp-main.6,2026,DAASI: Arabic Text Simplification Corpus for Israeli Government Documents,INC,INC,INC,OK,yes
+ACL Anthology,2026.babylm-main.39,2026,MoEP+: Enhancing Modular Expert Paths for Data-Efficient Language Modeling,E1,E1,E1,,no
+ACL Anthology,2026.babylm-main.48,2026,Pairing Original Text with Meaning-Preserving Rewrites for Sample-Efficient Small-Data Language Model Pretraining,E1,E1,E1,,no
+ACL Anthology,2026.bionlp-1.18,2026,Effects of Adaptive Pretraining in Specialized Domains for Named Entity Recognition,E1,E1,E1,,no
+ACL Anthology,2026.bionlp-1.36,2026,Evaluation of Multilingual Text Simplification for the Mental Health Domain: Exploring Small Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2026.bionlp-1.55,2026,Evaluating LLM-as-a-Judge for Medical Term Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.bucc-1.8,2026,Align and Shine: Building High-quality Sentence-aligned Corpora for Multilingual Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.cawl-1.11,2026,Inverse Text Normalization for Arabic Numbers in Streaming ASR,E1,E1,E1,,no
+ACL Anthology,2026.cl4health-1.10,2026,Medical Text Rewriting for Non-Experts: A Guideline-Driven LLM Approach,INC,INC,INC,OK,yes
+ACL Anthology,2026.cl4health-1.17,2026,Italian Medical Term Simplification: From Patient Information Leaflets to Simplified Language Resources,INC,INC,INC,OK,yes
+ACL Anthology,2026.cl4health-1.5,2026,An Open-Resource Knowledge Augmentation for Biomedical Lay Summarization,E7,E7,E7,,no
+ACL Anthology,2026.cl4health-1.7,2026,SimpliMED: Automatic Simplification of Cardiology Discharge Reports Using Large Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2026.codi-1.14,2026,"Errors in coreference resolution in German: Effects of modality, simplification and heterogeneous training data",INC,INC,INC,OK,yes
+ACL Anthology,2026.determit-1.2,2026,A Benchmark for Overgeneration Detection in Biomedical Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.determit-1.4,2026,From Complexity to Inclusivity: A Methodology for Drafting Patient-Centered Explanations of Gut-Brain Axis Concepts,INC,E1,E1,,no
+ACL Anthology,2026.determit-1.5,2026,Translation as Augmentation: Effect of Translated Data on Assessment of Difficulty,INC,E2,E2,,no
+ACL Anthology,2026.determit-1.9,2026,Assessing Small Language Models as Text Simplification Evaluators,INC,INC,INC,OK,yes
+ACL Anthology,2026.dmr-1.11,2026,Superframes: A Schema for Lexicon-free Frame-semantic Annotation,E1,E1,E1,,no
+ACL Anthology,2026.dtf-1.8,2026,Why Reconstructing Scrambled Texts Fails,E1,E1,E1,,no
+ACL Anthology,2026.eacl-demo.9,2026,Simplifying Outcomes of Language Model Component Analyses with ELIA,E1,E1,E1,,no
+ACL Anthology,2026.eacl-long.107,2026,Controlling Reading Ease with Gaze-Guided Text Generation,INC,INC,INC,OK,yes
+ACL Anthology,2026.eacl-long.131,2026,DETECT: Determining Ease and Textual Clarity of German Text Simplifications,INC,INC,INC,OK,yes
+ACL Anthology,2026.eacl-long.217,2026,Steering Large Language Models for Machine Translation Personalization,E1,E1,E1,,no
+ACL Anthology,2026.eacl-short.28,2026,STREAM-ZH: Simplified Topic Retrieval Exploration and Analysis Module for Chinese Language,E1,E1,E1,,no
+ACL Anthology,2026.eacl-short.3,2026,Logic Haystacks: Probing LLMs’ Long-Context Logical Reasoning (Without Easily Identifiable Unrelated Padding),E1,E1,E1,,no
+ACL Anthology,2026.eamt-1.37,2026,Translation Analytics for Freelancers II: Benchmarking Local LLMs for Confidential Translation Workflows,E1,E1,E1,,no
+ACL Anthology,2026.eamt-1.5,2026,Translating Under Pressure: Domain-Aware LLMs for Crisis Communication,INC,E1,INC,OK,yes
+ACL Anthology,2026.emnlp-main.1459,2026,Consensus Group Relative Policy Optimization for Text Generation,E1,E1,E1,,no
+ACL Anthology,2026.emnlp-main.2019,2026,SchemaToken: Tokenizing Database Schemas for Efficient and Robust Text-to-SQL Linking,E1,E1,E1,,no
+ACL Anthology,2026.emnlp-main.2132,2026,Subtraction Gets You More: Gap-Aware Retrieval for Multimodal Multi-Hop QA,E1,E1,E1,,no
+ACL Anthology,2026.emnlp-main.2306,2026,SIMPLE: A Comparative Study of Prompting and Fine-Tuning for LLM-Based Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.emnlp-main.2398,2026,Entropy Equilibrium Sampling: Tuning-Free Truncation for Language Model Decoding,E1,E1,E1,,no
+ACL Anthology,2026.emnlp-main.2579,2026,"Evaluating LLM Watermarking for Clinical EHR: Detectability, Style Shifts, and Helpfulness",E1,E1,E1,,no
+ACL Anthology,2026.emnlp-main.710,2026,VIB-Simp: IB-Inspired Output-Logit Regularization for German Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.emnlp-main.941,2026,Beyond Over-Simplification and Over-Personalization: Lexical Complexity Prediction for Leveled Reading,INC,E2,E2,,no
+ACL Anthology,2026.fever-1.5,2026,BiCon-Gate: Consistency-Gated De-colloquialisation for Dialogue Fact-Checking,E1,E1,E1,,no
+ACL Anthology,2026.findings-aacl.3,2026,ECQL: An Executable Benchmark for Auditable Corpus Query Semantic Parsing,E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.1112,2026,Simplify-Pro: A Two-level and Progressive LLM-based Framework for Auto Long Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.findings-acl.1438,2026,Benchmarking Vision-Language Models on Chinese Ancient Documents: From OCR to Knowledge Reasoning,E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.1791,2026,Q2EI: Query-to-Entity Inference for Semantic Condensation in Domain-Specific Retrieval,E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.479,2026,"Same Claim, Different Judgment: Benchmarking Scenario-Induced Bias in Multilingual Financial Misinformation Detection",E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.788,2026,"""Penny Wise, Pixel Foolish"": Bypassing Price Constraints in Multimodal Agents via Visual Adversarial Perturbations",E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.848,2026,FLEXITOKENS: Flexible Tokenization for Evolving Language Models,E1,E1,E1,,no
+ACL Anthology,2026.findings-acl.914,2026,MedLayBench-V: A Large-Scale Benchmark for Expert-Lay Semantic Alignment in Medical Vision Language Models,E1,E1,E1,,no
+ACL Anthology,2026.findings-eacl.279,2026,Let’s Simplify Step by Step: Guiding LLM Towards Multilingual Unsupervised Proficiency-Controlled Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.findings-emnlp.1046,2026,SENSESHIFT: Continuous Sentiment-Controlled Text generation via Encoder-based Mask Infilling,E1,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.1297,2026,MIMIC-CTRL-2026: A Realistic Clinical Trial Dataset to Benchmark LLM performance,E1,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.1513,2026,Retrieval-Augmented Simplification of Sectioned Biomedical Abstracts,INC,INC,INC,OK,yes
+ACL Anthology,2026.findings-emnlp.1533,2026,Ada-SQL: Efficient and Adaptive Reasoning for Text-to-SQL,E1,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.1723,2026,DrDEE: A Deconstruction-Reconstruction Framework for Document-Level Event Extraction,E1,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.2159,2026,Beyond Lexical and Syntactic: Better Text Simplicity Analysis Informed by Psycholinguistic Research,INC,INC,INC,OK,yes
+ACL Anthology,2026.findings-emnlp.534,2026,UniDoc-Bench: A Unified Benchmark for Document-Centric Multimodal RAG,E1,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.6,2026,PRL: Prompts from Reinforcement Learning,INC,E1,E1,,no
+ACL Anthology,2026.findings-emnlp.677,2026,Continuous Difficulty Control for Text Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.findings-emnlp.812,2026,Diagnosing Subword Boundary Conflicts in Diffusion Language Models through Sentence Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.gaze4nlp-1.3,2026,Exploring Cognitively Informed Sentence Simplification with Gaze-Guided Text Generation,INC,INC,INC,OK,yes
+ACL Anthology,2026.gaze4nlp-1.4,2026,Impact of Text Simplification on Eye-Tracking-Based Reading Profiles Across Domains,E5,E5,E5,,no
+ACL Anthology,2026.law-main.2,2026,Parser agreement and disagreement in L2 Korean UD: Implications for human-in-the-loop annotation,E1,E1,E1,,no
+ACL Anthology,2026.law-main.3,2026,Rules-based system for Czech legal text readability,E1,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.128,2026,IREKIER: An Easy Read Corpus for Basque and Spanish,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.45,2026,"“Decode the Law"": Towards Legal Text Simplification with Large Language Models",INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.483,2026,OasisSimp: An Open-source Asian-English Sentence Simplification Dataset,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.486,2026,Comparing Reading Behavior across Reader Expertise and Text Complexity: Insights from the French Eye-Tracking Corpus (FETA),E2,E5,E5,,no
+ACL Anthology,2026.lrec-1.570,2026,Controllable Sentence Simplification in Italian: Fine-Tuning Large Language Models on Automatically Generated Resources,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.571,2026,"Evaluating LLM-based Text Simplification for German: Effects on Post-Editing Effort, Quality Ratings, and User Comprehension",INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.572,2026,Reading Time in the Wild: An Assessment of Readability Predictors Based on Naturally-Observed Reading Times,E2,E2,E2,,no
+ACL Anthology,2026.lrec-1.573,2026,Document-Level Text Simplification in Estonian Using Large Language Models,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.574,2026,A Human-in/on-the-Loop Framework for Accessible Text Generation,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.81,2026,Transformer-Enabled Diachronic Analysis of Vedic Sanskrit: Neural Methods for Quantifying Types of Language Change,E1,E1,E1,,no
+ACL Anthology,2026.lrec-1.824,2026,Using LLMs to Extract Instances of Schematic Constructions from Unannotated L2 Learner Corpora,INC,E1,E1,,no
+ACL Anthology,2026.lrec-1.85,2026,Evaluation of Document-Level Text Simplification in Japanese,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.86,2026,Parallel Corpus Filtering Based on Semantic Similarity and Surface Dissimilarity for Japanese Text Simplification with LLMs,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.87,2026,A Multilingual Human Annotated Corpus of Original and Easy-to-Read Texts to Support Access to Democratic Participatory Processes,INC,INC,INC,OK,yes
+ACL Anthology,2026.lrec-1.98,2026,SWE-QA: A Dataset and Benchmark for Complex Code Understanding,E1,E1,E1,,no
+ACL Anthology,2026.lt4cpr-1.14,2026,Extractive Corroboration Pipeline for Crisis Situation Report Generation from Social Media,E1,E1,E1,,no
+ACL Anthology,2026.lt4hala-1.16,2026,A Computational Evaluation of Syllabic Hypotheses for Rongorongo: Evidence from N-gram Analysis,E1,E1,E1,,no
+ACL Anthology,2026.ltedi-1.5,2026,Evaluating Direct Preference Optimization for Personalizing German Automatic Text Simplifications for Persons with Intellectual Disabilities,INC,INC,INC,OK,yes
+ACL Anthology,2026.mrl-1.5,2026,Language Coverage Is Not Variety Coverage: Lexical Underrepresentation of Classical Chinese in Multilingual Tokenizers,E1,E1,E1,,no
+ACL Anthology,2026.multilll-1.6,2026,Cross-Lingual TTS for Indian Languages: A Benchmark and Inference-Time Duration Estimation Strategies,E1,E1,E1,,no
+ACL Anthology,2026.nllp-1.16,2026,"Tensions Between Copyright, Contract, Accessibility and Technology in Australia: A Case Study on Legal Information Access",INC,E1,E1,,no
+ACL Anthology,2026.nlpcss-1.4,2026,Learning Moral Diversity: Modelling Individual Perspectives in Moral Classification of Texts,E1,E1,E1,,no
+ACL Anthology,2026.propor-1.39,2026,LegalSim-PT: Building a Dataset for Legal Document Simplification in Portuguese Leveraging Linguistic Metrics,INC,INC,INC,OK,yes
+ACL Anthology,2026.propor-2.19,2026,Annotation Guidelines and Challenges for Automatic Simplification of Portuguese Drug Leaflets,INC,INC,INC,OK,yes
+ACL Anthology,2026.propor-2.5,2026,FlowDisco: Interactive Exploration of Dialogue Flows,E1,E1,E1,,no
+ACL Anthology,2026.readi-1.1,2026,Revisiting German Complex Word Identification: Contextualized LLMs and Feature Injection,E2,E2,E2,,no
+ACL Anthology,2026.readi-1.12,2026,Proficiency-Controlled Text Simplification in European Portuguese: A Preliminary Study using Prompting Approaches,INC,INC,INC,OK,yes
+ACL Anthology,2026.readi-1.13,2026,Automatic Text Simplification for French Medical Documents with LLMs: The Role of Target Audience and Genre,INC,INC,INC,OK,yes
+ACL Anthology,2026.readi-1.15,2026,A Meta-evaluation of Automatic Metrics for Elaborative Simplification,INC,INC,INC,OK,yes
+ACL Anthology,2026.readi-1.16,2026,Readability Measures in Automatic Text Simplification: Is Simplification Quality a Coherent Construct?,INC,INC,INC,OK,yes
+ACL Anthology,2026.readi-1.3,2026,Taming CATS: Controllable Automatic Text Simplification through Instruction Fine-Tuning with Control Tokens,INC,INC,INC,OK,yes
+ACL Anthology,2026.readi-1.4,2026,"PLABA-EVAL: A Multi-Dimensional, In-Context Sentence Readability Dataset for Medical Text",E1,E2,E2,,no
+ACL Anthology,2026.readi-1.9,2026,Plan-Guided Text Simplification with Extended Contexts,INC,INC,INC,OK,yes
+ACL Anthology,2026.semeval-1.351,2026,clulab-retrieval at SemEval-2026 Task 8: A Comparative Analysis of Dense Retrievers and HyDE for Multi-Turn Conversational Retrieval,E1,E1,E1,,no
+ACL Anthology,2026.sigdial-1.2,2026,Rethinking Binary Evaluation of Turn-Taking under Inherent Ambiguity,E1,E1,E1,,no
+ACL Anthology,2026.signlang-1.18,2026,"Formalising Sign Language Depiction, Characterising Categories and Measuring Iconicity with AZee",E1,E1,E1,,no
+ACL Anthology,2026.stil-1.25,2026,Novo CorPop Saúde: Data Collection for Simplified Health Communication in a Brazilian Patient Information Leaflet Corpus,INC,INC,INC,OK,yes
+ACL Anthology,2026.stil-1.33,2026,Validating Semantic Content in Sentence Simplification using OpenIE and Relational Graphs,INC,INC,INC,X-lang,no
+ACL Anthology,2026.surgellm-1.1,2026,UNJOIN: Enhancing Multi-Table Text-to-SQL Generation via Schema Simplification,E1,E1,E1,,no
+ACL Anthology,2026.tacl-1.114,2026,The Extractive-Abstractive Spectrum: Uncovering Verifiability Trade-offs in LLM Generations,E1,E1,E1,,no
+ACL Anthology,2026.wassa-1.10,2026,Emotion-aware text simplification of user generated content using LLMs,INC,INC,INC,OK,yes
+ACL Anthology,2026.wildre-1.15,2026,Integrating Cultural Wisdom and Digital Technologies for Children’s Moral and Emotional Development,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.111,2026,Beyond Rankings: Insights from ALTAE’s PTT-MULTITAN Submission to the WMT 2026 Shared Task on Automated Translation Quality Evaluation Systems,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.133,2026,COMET Sensitivity-Guided Mixed Precision Quantization for the WMT26 Model Compression Task,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.140,2026,Layer-Aware Native Quantization for Compact Machine Translation: A WMT26 English-to-Chinese Submission,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.169,2026,MAGADIR at WMT 2026: Cross-System QE Re-ranking and Entity-Aware Selection for Low-Resource Arabic-English Translation,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.202,2026,QwenSub-MT Framework for WMT 2026 Video Subtitle Translation,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.204,2026,Laniqo at WMT26 Video Subtitle Translation Shared Task: Multi-Objective Fusion of Pareto-Optimal Candidates,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.22,2026,Translationese as a Rational Response to Translation Task Difficulty,E1,E1,E1,,no
+ACL Anthology,2026.wmt-main.73,2026,RFMT at WMT 2026 General Translation Task,E1,E1,E1,,no
+Publisher platforms,,,Applied Artificial Intelligence 10.1080/08839514.2024.2340393,,,E1,,no
+Publisher platforms,,,Rossetti & Van Waes 2022 Frontiers AI 10.3389/frai.2022.983008,,,E5,,no
+Publisher platforms,,,Ermakova et al. 2023 editorial 10.3389/frai.2023.1128446,,,E3,,no
+Publisher platforms,,,Al-Thanyyan & Azmi 2021 10.1145/3442695,,,E4,,no
+Publisher platforms,,,North et al. 2025 10.1007/s10844-024-00882-9,,,E4,,no
+Publisher platforms,,,Paetzold & Specia 2017 JAIR 60,,,E4,,no
+Publisher platforms,,,Freyer & Kempt 2024 10.1007/s10676-024-09792-4,,,E4,,no
+Publisher platforms,,,Vecchiato 2022 10.3389/frai.2022.1042258,,,E4,,no
+Publisher platforms,,,Krenn et al. 2026 10.2196/88365,,,E4,,no
+Publisher platforms,,,IETE Technical Review 10.1080/02564602.2022.2055670,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,Aphasiology 10.1080/02687038.2026.2729384,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,Information Processing & Management article 104747 (2026),,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,Mathematics 13(3) 2025 Lithuanian ATS,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,Lexical simplification benchmarks EN/PT/ES (PMC9536312),,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,SimplifyMyText ECIR 2025 10.1007/978-3-031-88717-8_32,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,JMIR 10.2196/77149,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,JMIR 10.2196/69955,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,,,Int J Speech Technol 10.1007/s10772-024-10146-0,,,INC,not retrieved (metadata unverifiable),no
+Publisher platforms,10.1017/S1351324923000566,2024,How do control tokens affect natural language generation tasks like text simplification,,,INC,OK,yes
+Publisher platforms,,2019,Identifying signs of syntactic complexity for rule-based sentence simplification,,,INC,OK,yes
+Publisher platforms,10.3390/math11092063,2023,Text simplification to specific readability levels,,,INC,OK,yes
+Publisher platforms,10.3390/a17110533,2024,Automatic simplification of Lithuanian administrative texts,,,INC,OK,yes
+Publisher platforms,10.1007/s13042-026-03202-5,2026,Improved complex words simplification in non-annotated text using a deep-learning-based lexical complexity prediction model,,,INC,OK,yes
+Publisher platforms,10.1007/978-3-032-04354-2_9,2026,SimpleText Best of Labs in CLEF-2024: Application of large language models for scientific text simplification,,,INC,OK,yes
+Publisher platforms,10.1038/s44277-025-00029-w,2025,Language models in digital psychiatry: challenges with simplification of healthcare materials,,,INC,"E8 (protocol amendment, 17 Dec 2026)",no
+Publisher platforms,10.1038/s41746-026-02589-3,2026,Multidimensional evaluation of large language models in radiology report readability,,,INC,OK,yes
