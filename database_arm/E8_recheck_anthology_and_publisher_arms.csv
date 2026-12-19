@@ -1,0 +1,2 @@
+id,title,decision,note
+aich-etal-2025,Language models in digital psychiatry: challenges with simplification of healthcare materials,E8,"One prompt fixed after a GPT-4 pilot, applied to five LLMs; only Flesch-Kincaid grade reported; accuracy reviewed qualitatively, not measured; no meaning-preservation, human or reader evaluation."

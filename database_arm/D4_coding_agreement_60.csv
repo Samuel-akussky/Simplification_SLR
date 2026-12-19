@@ -1,0 +1,7 @@
+field,agreement,kappa_weighted
+granularity,60/60 (100.0%),1.0
+contribution,58/60 (96.7%),0.949
+paradigm,57/60 (95.0%),0.959
+domain,57/60 (95.0%),0.955
+discourse_mentioned,60/60 (100.0%),1.0
+entity_reference,60/60 (100.0%),1.0
