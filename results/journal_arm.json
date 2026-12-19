@@ -1,0 +1,238 @@
+[
+ {
+  "key": "li-shardlow-2024",
+  "authors": [
+   [
+    "Z.",
+    "Li"
+   ],
+   [
+    "Matthew",
+    "Shardlow"
+   ]
+  ],
+  "year": 2024,
+  "title": "How do control tokens affect natural language generation tasks like text simplification",
+  "venue": "Natural Language Engineering",
+  "vol": "30",
+  "issue": "5",
+  "pages": "915–942",
+  "doi": "10.1017/S1351324923000566",
+  "jtype": "journal"
+ },
+ {
+  "key": "evans-orasan-2019",
+  "authors": [
+   [
+    "Richard",
+    "Evans"
+   ],
+   [
+    "Constantin",
+    "Orăsan"
+   ]
+  ],
+  "year": 2019,
+  "title": "Identifying signs of syntactic complexity for rule-based sentence simplification",
+  "venue": "Natural Language Engineering",
+  "vol": "25",
+  "issue": "1",
+  "pages": "",
+  "doi": "",
+  "jtype": "journal"
+ },
+ {
+  "key": "alkaldi-inkpen-2023",
+  "authors": [
+   [
+    "Wejdan",
+    "Alkaldi"
+   ],
+   [
+    "Diana",
+    "Inkpen"
+   ]
+  ],
+  "year": 2023,
+  "title": "Text simplification to specific readability levels",
+  "venue": "Mathematics",
+  "vol": "11",
+  "issue": "9",
+  "pages": "2063",
+  "doi": "10.3390/math11092063",
+  "jtype": "journal"
+ },
+ {
+  "key": "mandravickaite-etal-2024",
+  "authors": [
+   [
+    "Justina",
+    "Mandravickaitė"
+   ],
+   [
+    "Eglė",
+    "Rimkienė"
+   ],
+   [
+    "Danguolė Kotryna",
+    "Kapkan"
+   ],
+   [
+    "Danguolė",
+    "Kalinauskaitė"
+   ],
+   [
+    "Tomas",
+    "Krilavičius"
+   ]
+  ],
+  "year": 2024,
+  "title": "Automatic simplification of Lithuanian administrative texts",
+  "venue": "Algorithms",
+  "vol": "17",
+  "issue": "11",
+  "pages": "533",
+  "doi": "10.3390/a17110533",
+  "jtype": "journal"
+ },
+ {
+  "key": "han-etal-2026",
+  "authors": [
+   [
+    "Tonghui",
+    "Han"
+   ],
+   [
+    "Y.",
+    "Bi"
+   ],
+   [
+    "Maurice",
+    "Mulvenna"
+   ],
+   [
+    "Xinru",
+    "Zhang"
+   ],
+   [
+    "Xiaolu",
+    "Liu"
+   ],
+   [
+    "Dongqiang",
+    "Yang"
+   ]
+  ],
+  "year": 2026,
+  "title": "Improved complex words simplification in non-annotated text using a deep-learning-based lexical complexity prediction model",
+  "venue": "International Journal of Machine Learning and Cybernetics",
+  "vol": "17",
+  "issue": "",
+  "pages": "357",
+  "doi": "10.1007/s13042-026-03202-5",
+  "jtype": "journal"
+ },
+ {
+  "key": "largey-etal-2026",
+  "authors": [
+   [
+    "Nicholas",
+    "Largey"
+   ],
+   [
+    "Reihaneh",
+    "Maarefdoust"
+   ],
+   [
+    "Shea",
+    "Durgin"
+   ],
+   [
+    "Behrooz",
+    "Mansouri"
+   ]
+  ],
+  "year": 2026,
+  "title": "SimpleText Best of Labs in CLEF-2024: Application of large language models for scientific text simplification",
+  "venue": "Experimental IR Meets Multilinguality, Multimodality, and Interaction (CLEF 2025), Lecture Notes in Computer Science 16089",
+  "vol": "",
+  "issue": "",
+  "pages": "128–141",
+  "doi": "10.1007/978-3-032-04354-2_9",
+  "jtype": "proceedings"
+ },
+ {
+  "key": "aich-etal-2025",
+  "authors": [
+   [
+    "Ankit",
+    "Aich"
+   ],
+   [
+    "Tingting",
+    "Liu"
+   ],
+   [
+    "Salvatore",
+    "Giorgi"
+   ],
+   [
+    "Kelsey",
+    "Isman"
+   ],
+   [
+    "Ruhshana",
+    "Bobojonova"
+   ],
+   [
+    "Lyle",
+    "Ungar"
+   ],
+   [
+    "Brenda",
+    "Curtis"
+   ]
+  ],
+  "year": 2025,
+  "title": "Language models in digital psychiatry: challenges with simplification of healthcare materials",
+  "venue": "NPP—Digital Psychiatry and Neuroscience",
+  "vol": "3",
+  "issue": "",
+  "pages": "10",
+  "doi": "10.1038/s44277-025-00029-w",
+  "jtype": "journal"
+ },
+ {
+  "key": "mao-etal-2026",
+  "authors": [
+   [
+    "Yunhai",
+    "Mao"
+   ],
+   [
+    "Chunyan",
+    "Wang"
+   ],
+   [
+    "Yuxin",
+    "Li"
+   ],
+   [
+    "Wei",
+    "Wang"
+   ],
+   [
+    "Mengchao",
+    "Zhang"
+   ]
+  ],
+  "year": 2026,
+  "title": "Multidimensional evaluation of large language models in radiology report readability",
+  "venue": "npj Digital Medicine",
+  "vol": "9",
+  "issue": "",
+  "pages": "585",
+  "doi": "10.1038/s41746-026-02589-3",
+  "jtype": "journal"
+ }
+]
