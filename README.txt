@@ -7,7 +7,7 @@ Code, data and supplementary material
 Authors
 -------
 Samuel Adu-Gyimah, Najim Ussiph, Yaw Marfo Missah, Michael Asante,
-Prince Clement Addo, Joshua Caleb Dagadu
+Prince Clement Addo
 
 Corresponding author: Samuel Adu-Gyimah (sagyimah@usted.com)
 Repository:           https://github.com/Samuel-akussky/Simplification_SLR
@@ -273,8 +273,7 @@ the authors' direction. In the Anthology arm it helped patch the code and
 carried out one of the two screening passes. In the database arm it
 harmonised and deduplicated the exports, applied the screening rule,
 carried out the manual screening reading, the verification sample and the
-rescue passes, assessed eligibility and coded study characteristics. It
-also drafted text. The first author checked a random sample of 60
+rescue passes, assessed eligibility and coded study characteristics. The first author checked a random sample of 60
 database-arm codes. The authors reviewed the outputs and take full
 responsibility for them.
 
